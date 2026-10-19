@@ -127,3 +127,9 @@ Créé `docs/lexique.md` pour centraliser les termes techniques de la
 formation et du projet Kasa. Chaque entrée contient une définition simple
 et un exemple concret. Les prochains termes utiles seront ajoutés dans ce
 fichier sans répéter les notions déjà présentes.
+
+### README du dépôt docs — 2026-10-19
+
+Créé `docs/README.md` avec la procédure de mise à jour du dépôt privé de
+documentation, les vérifications Git et la règle d'absence de
+co-auteur Copilot.
