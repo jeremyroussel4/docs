@@ -85,6 +85,19 @@ Partie visible d'une application, exécutée dans le navigateur.
 http://localhost:5173
 ```
 
+## `index.html`
+
+Page HTML principale d'une application web. Dans un projet React créé avec
+Vite, elle contient notamment l'élément qui accueillera l'application et
+charge le fichier JavaScript d'entrée, souvent `src/main.jsx`.
+
+**Exemple :**
+
+```html
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+```
+
 ## Git
 
 Outil qui conserve l'historique des versions d'un projet.
@@ -103,6 +116,31 @@ Service en ligne qui héberge un dépôt Git distant.
 
 ```text
 https://github.com/jeremyroussel4/kasa
+```
+
+## JSX
+
+Syntaxe qui permet d'écrire une structure ressemblant à du HTML dans du
+JavaScript. React l'utilise pour décrire ce qu'un composant doit afficher.
+Vite transforme ensuite ce code pour qu'il puisse être exécuté dans le
+navigateur.
+
+**Exemple :**
+
+```jsx
+const titre = <h1>Bienvenue sur Kasa</h1>;
+```
+
+## `main.jsx`
+
+Fichier d'entrée JavaScript d'une application React. Il importe les
+composants nécessaires et demande à React d'afficher le composant principal
+dans l'élément HTML qui porte généralement l'identifiant `root`.
+
+**Exemple :**
+
+```jsx
+createRoot(document.getElementById('root')).render(<App />);
 ```
 
 ## npm
@@ -161,6 +199,18 @@ function Welcome() {
 }
 ```
 
+## ReactDOM
+
+Partie de React qui relie les composants React à la page du navigateur.
+`createRoot` crée le point d'affichage de l'application, puis `render` y
+affiche un composant.
+
+**Exemple :**
+
+```jsx
+import { createRoot } from 'react-dom/client';
+```
+
 ## Rebase
 
 Opération Git qui replace les commits locaux au-dessus d'une autre base.
@@ -191,9 +241,24 @@ Protocole qui permet de s'authentifier auprès d'un serveur avec une clé.
 git@github.com:jeremyroussel4/kasa.git
 ```
 
+## StackBlitz
+
+Environnement de développement en ligne qui permet de créer ou d'ouvrir un
+projet, de modifier ses fichiers et d'en voir le résultat dans un aperçu du
+navigateur. Il peut exécuter des projets basés sur Vite directement dans le
+navigateur.
+
+**Exemple :**
+
+```text
+Fichiers du projet + éditeur + aperçu de l'application
+```
+
 ## Vite
 
-Outil qui crée et lance rapidement une application frontend moderne.
+Outil de développement qui sert l'application pendant qu'on travaille et
+prépare les fichiers optimisés pour la mise en production. Sa commande de
+création peut aussi générer le squelette initial d'un projet.
 
 **Exemple :**
 
