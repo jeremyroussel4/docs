@@ -14,7 +14,7 @@ Ce dépôt privé contient les documents de suivi et de formation associés
 Depuis le dossier `docs/` :
 
 ```bash
-cd /Users/jeremy/developement/kasa/docs
+cd "/Users/jeremy/Library/Mobile Documents/iCloud~md~obsidian/Documents/Kasa — Notes de projet/docs"
 ```
 
 Après avoir modifié un document :
@@ -22,7 +22,7 @@ Après avoir modifié un document :
 ```bash
 git status
 git diff --check
-git add JOURNAL.md ROADMAP.md lexique.md
+git add JOURNAL.md ROADMAP.md lexique.md README.md
 git status
 ```
 
@@ -78,5 +78,7 @@ Le remote attendu est :
 git@github.com:jeremyroussel4/docs.git
 ```
 
-Les commandes du frontend doivent être exécutées séparément depuis
-`/Users/jeremy/developement/kasa/front`.
+Les commandes du frontend de Kasa doivent être exécutées séparément depuis
+le dossier `front/` du dépôt frontend Kasa. L'exercice local
+`la-maison-jungle` se trouve dans
+`/Users/jeremy/developement/Exercices/la-maison-jungle`.
