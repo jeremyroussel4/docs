@@ -1,135 +1,133 @@
-# JOURNAL — Projet Kasa
 
-Ce fichier conserve une trace courte et fiable du travail effectué, des
-résultats vérifiés, des notions apprises et de la prochaine action.
+## État actuel — 24 octobre 2026
 
-> **Règle :** distinguer ce qui a été réalisé, ce qui a été vérifié et ce
-> qui reste à vérifier. Ne noter comme réussi que ce qui a effectivement
-> été confirmé.
+- **Projet :** poursuite de l'apprentissage de React avec l'exercice `la-maison-jungle`.
+- **Étape actuelle :** comprendre le JSX, les composants, les props et la composition de composants.
+- **Notion approfondie :** comprendre le rôle de `children` lorsqu'un composant est placé entre les balises d'un autre composant.
 
-## État actuel du projet
+## 2026-10-24 — React : JSX, composants, props et `children`
+
+**Fait**
+- Revu la différence entre du HTML et du JSX dans un composant React.
+- Compris que `Greeting` est une fonction qui reçoit des props et retourne du JSX.
+- Compris que `name` est une prop classique transmise avec `<Greeting name="pipi de Chat" />`.
+- Compris que `children` est une prop spéciale qui contient tout ce qui est placé entre `<Banner>` et `</Banner>`.
+- Compris que placer `<Greeting />` à l'intérieur de `<Banner>` en fait un élément de `children`.
+- Revu la déstructuration des props avec `({ children })` et `({ name })`.
+- Compris que `className` en JSX correspond à `class` en HTML et qu'une classe CSS doit être définie dans un fichier CSS.
+- Observé que deux éléments ayant la même classe peuvent avoir une apparence différente si leurs balises HTML sont différentes, par exemple `<h1>` et `<p>`.
+- Revu les exports et les imports de `Banner` et `Greeting`.
+
+**À retenir**
+- Un composant React est une fonction JavaScript qui retourne du JSX.
+- Les props sont des informations transmises par un composant parent à un composant enfant.
+- `children` permet à un composant parent d'afficher le contenu placé à l'intérieur de ses balises.
+- `className="lmj-title"` utilise directement la valeur `"lmj-title"`, tandis que `className={className}` utilise la valeur d'une variable.
+- `Banner` et `Greeting` peuvent être définis dans le même fichier tout en restant deux composants distincts.
+
+**Suite**
+- Continuer les exercices React sur les événements et `useState`.
+- Poursuivre la construction de `la-maison-jungle` avant de commencer le développement fonctionnel de Kasa.
+
+## État actuel — 23 octobre 2026
+
+- **Projet :** poursuite de l'apprentissage React avant le développement fonctionnel de Kasa.
+- **Exercice local :** création de `la-maison-jungle` avec Vite dans `/Users/jeremy/developement/Exercices`.
+- **Vérifications :** dépendances installées ; `npm run lint` et `npm run build` réussissent.
+- **Étape actuelle :** comprendre les composants réutilisables, les props, les listes et le rendu conditionnel.
+
+## 2026-10-23 — React : projet Vite et composants réutilisables
+
+**Fait**
+- Créé un projet React local avec `npm create vite@latest la-maison-jungle -- --template react`.
+- Installé les dépendances avec `npm install`.
+- Remplacé l'écran de démonstration Vite par un composant `Banner` affichant « 🌿 La maison jungle ».
+- Organisé les composants dans `src/components`, notamment `Banner`, `Cart`, `ShoppingList`, `PlantItem` et `CareScale`.
+- Affiché le panier avec trois prix et un total de 33 €.
+- Affiché les plantes depuis `plantList` avec `map()`, et regroupé les catégories avec `reduce()`.
+- Compris `CareScale` : ses props `scaleValue` et `careType` déterminent le nombre et le type d'icônes affichées pour l'eau ou la lumière.
+- Appris à lancer le rendu en direct avec `npm run dev` et l'adresse locale `http://localhost:5173`.
+
+**À retenir**
+- Vite fournit le serveur de développement et le build de production d'un projet React.
+- Les props permettent de transmettre des données à un composant réutilisable.
+- `map()` génère plusieurs éléments à partir d'un tableau ; chaque élément rendu doit avoir une `key`.
+- Un ternaire et une comparaison permettent de faire du rendu conditionnel.
+
+**Suite**
+- Continuer les exercices du cours sur les événements et `useState`.
+- Remplacer progressivement l'alerte de `PlantItem` par une interaction avec le panier.
+
+## État actuel — 22 octobre 2026
 
 - **Projet :** Projet 8 OpenClassrooms — Kasa.
-- **Dépôt frontend :** [https://github.com/jeremyroussel4/kasa](https://github.com/jeremyroussel4/kasa)
-- **Branche :** `main`, suivie par `origin/main`.
-- **Phase actuelle :** environnement technique initialisé ; début du
-  développement fonctionnel à venir.
-- **Frontend :** Vite + React dans `front/` ; le dépôt comprend
-  `package.json`, `package-lock.json`, `src/`, `index.html` et
-  `vite.config.js`.
-- **Backend :** dépôt de test OpenClassrooms récupéré dans `back/` ; son
-  endpoint `/api/properties` a répondu sur `http://localhost:8080`.
-- **Tests :** à mettre en place selon les consignes du projet.
-- **Prochaine action :** commencer la première tâche fonctionnelle de la
-  roadmap après vérification de l'état Git du frontend.
+- **Frontend :** Vite + React dans `front/` ; dépôt public `jeremyroussel4/kasa`, branche `main`.
+- **Backend :** dépôt de test OpenClassrooms dans `back/` ; l’API `/api/properties` a répondu sur `http://localhost:8080`.
+- **Documentation :** dépôt privé `jeremyroussel4/docs` dans le coffre Obsidian iCloud « Kasa — Notes de projet », également ouvert dans VS Code.
+- **Étape actuelle :** suivre le cours React avant de commencer le développement fonctionnel de Kasa.
 
-## Séance — 19 octobre 2026
+## 2026-10-22 — React : composants, JSX et exercice
 
-### Réalisé
+**Fait**
+- Lu le chapitre « Écrivez du code modulaire avec les composants en JSX ».
+- Avancé l’exercice StackBlitz P1C3 : transformé le nom de la boutique en majuscules, composé `Banner` avec `Header` et `Description`, puis créé `Cart` avec trois plantes, leurs prix et un total de 33 €.
+- Passé en revue les questions du quiz « Comprendre les principes de React ».
 
-- Initialisé le frontend avec Vite et React.
-- Installé les dépendances du frontend et du backend.
-- Récupéré le backend fourni dans un dépôt séparé.
-- Organisé le projet local en `front`, `back` et `docs`.
-- Initialisé Git pour le frontend.
-- Créé et synchronisé le dépôt GitHub public :
-  [jeremyroussel4/kasa](https://github.com/jeremyroussel4/kasa).
-- Vérifié l'attribution du commit publié à Jeremy Roussel, sans
-  co-auteur Copilot.
-- Protégé les fichiers `.env` par les règles de `front/.gitignore`.
-- Rédigé un README pour expliquer le projet et son lancement.
+**À retenir**
+- Une interface React se construit en assemblant des composants réutilisables ; un composant peut en afficher d’autres.
+- Les accolades `{}` dans le JSX affichent une valeur ou le résultat d’une expression JavaScript.
+- Une constante (`const`) peut garder un prix ou un total calculé à partir d’autres valeurs.
+- Plusieurs éléments côte à côte doivent être regroupés dans un parent, par exemple un Fragment `<>...</>`.
 
-### Résultats vérifiés
+**Suite**
+- Vérifier dans l’aperçu StackBlitz que la bannière, le panier, les trois prix et le total de 33 € s’affichent.
+- Terminer le quiz, puis commencer « Créez votre premier projet React avec Vite ».
 
-- Le frontend compile avec `npm run build` depuis `front/`.
-- L'API backend répond depuis `back/backend/` sur
-  `http://127.0.0.1:8080/api/properties`.
-- Le dépôt frontend utilise le remote SSH
-  `git@github.com:jeremyroussel4/kasa.git`.
-- Le commit publié est attribué à `Jeremy Roussel
-  <rousseljeremy34@gmail.com>`.
-- Aucun trailer `Co-authored-by: Copilot` n'a été ajouté.
-- `node_modules/` et `dist/` sont ignorés par le frontend.
+## 2026-10-21 — React et documentation iCloud
 
-### Reste à vérifier
+**Fait**
+- Exploré le projet d’exercice StackBlitz et son aperçu dans le navigateur.
+- Enrichi `docs/lexique.md` avec StackBlitz, Vite, React, ReactDOM, JSX, `index.html` et `main.jsx`. Le commit du lexique sur `main` a été confirmé.
+- Copié le dépôt `docs`, avec son historique Git, dans le coffre iCloud ; ajouté ce dossier à VS Code et supprimé l’ancienne copie locale.
 
-- Le README récemment précisé est modifié localement et doit encore être
-  commité puis poussé.
-- React Router n'est pas encore installé ; il sera ajouté au début de
-  l'étape de routage.
-- L'interface actuelle dans `front/src/App.jsx` est encore l'écran de
-  démonstration généré par Vite.
-- Les tests unitaires et leur couverture restent à mettre en place.
+**À retenir**
+- StackBlitz fournit un éditeur et un aperçu de l’application.
+- `index.html` charge `src/main.jsx`, qui importe les composants et les affiche dans `#root`.
+- iCloud synchronise les fichiers ; Git garde leur historique. VS Code peut ouvrir plusieurs dépôts. Un commit enregistre les changements, puis un push les envoie au dépôt distant.
 
-### Notions et pratiques mises en place
+**Suite**
+- Vérifier la synchronisation du coffre sur l’iPhone.
+- Continuer le cours React et consigner les notions utiles.
 
-- Initialisation d'une application React avec Vite.
-- Installation des dépendances avec npm.
-- Gestion d'un dépôt Git et synchronisation avec GitHub.
-- Vérification de l'identité de l'auteur des commits.
-- Protection des fichiers de configuration locale avec `.gitignore`.
-- Séparation entre frontend, backend et documentation.
+## 2026-10-21 — Exercice React
+- Forké l’exercice StackBlitz pour conserver ma propre version et pouvoir le reprendre plus tard.
+- Créé un composant `Header` qui affiche le titre « La maison jungle » dans une balise `<h1>`, puis affiché ce composant dans la page.
+- Vérifié que l’affichage simple sur fond blanc correspond à l’exercice ; le style viendra ensuite.
 
-### Décisions prises
+**À retenir**
+- React permet de construire une page avec des morceaux séparés en composants, par exemple une carte de logement.
+- `createRoot` relie React à la zone `#root` de la page HTML ; `render` y affiche le composant.
+- Une bibliothèque est une boîte à outils qu’on appelle quand on en a besoin ; un framework donne davantage de cadre à l’application. React est généralement présenté comme une bibliothèque pour construire l’interface.
+- Ajouté au lexique les notions de composant React et de balise `<h1>`.
 
-- Le dépôt GitHub public contient uniquement le frontend situé dans
-  `front/`.
-- Le backend officiel reste séparé dans `back/` et n'est pas poussé vers
-  le dépôt personnel.
-- Les documents Markdown dans `docs/` restent locaux et ne sont pas
-  versionnés.
-- Aucun commit ne doit contenir de co-auteur Copilot.
+## 2026-10-19 — Mise en place initiale
 
-### Prochaine action concrète
+**Fait**
+- Initialisé le frontend avec Vite et React, installé les dépendances et récupéré le backend de test OpenClassrooms dans un dossier séparé.
+- Organisé le projet en `front/`, `back/` et `docs/`, puis initialisé Git pour le frontend.
+- Créé le dépôt GitHub public `jeremyroussel4/kasa` pour le frontend, protégé `.env` avec `front/.gitignore` et rédigé le README.
 
-1. Vérifier `git diff --check` et `git status` depuis `front/`.
-2. Vérifier l'auteur et le message avant le prochain commit.
-3. Commiter puis pousser la mise à jour du README sans co-auteur
-   Copilot.
-4. Commencer ensuite le routage React Router.
+**Vérifié pendant cette séance**
+- `npm run build` réussissait dans `front/` ; le backend répondait à `/api/properties` sur `http://localhost:8080`.
+- Les commits étaient attribués à Jeremy Roussel sans co-auteur Copilot ; `node_modules/` et `dist/` étaient ignorés.
+
+**À retenir**
+- Premiers repères sur Vite, React, npm, Git/GitHub, `.gitignore` et la séparation frontend/backend/documentation.
+
+**Décisions**
+- Le dépôt public `kasa` contient le frontend ; le backend de test reste séparé.
+- Les commits sont attribués à Jeremy Roussel, sans co-auteur Copilot.
 
 ---
 
-## Modèle pour les prochaines séances
-
-### Séance — AAAA-MM-JJ
-
-## **Objectif**
-
-## **Actions réalisées**
-
-## **Résultats vérifiés**
-
-## **Notions apprises**
-
-## **Difficultés / questions**
-
-## **Décisions prises**
-
-## **Prochaine action concrète**
-
-## **Commandes exécutées (si utile)**
-
----
-
-## Règles d'utilisation
-
-- Garder les entrées courtes et utiles.
-- Noter les solutions aux difficultés récurrentes.
-- Préciser si une vérification a été effectuée par moi-même ou rapportée
-  par l'utilisateur.
-- Mettre à jour l'état actuel lorsque le projet avance.
-- Mettre à jour `ROADMAP.md` après avoir vérifié les critères d'une étape.
-
-### Ajout du lexique interne — 2026-10-19
-
-Créé `docs/lexique.md` pour centraliser les termes techniques de la
-formation et du projet Kasa. Chaque entrée contient une définition simple
-et un exemple concret. Les prochains termes utiles seront ajoutés dans ce
-fichier sans répéter les notions déjà présentes.
-
-### README du dépôt docs — 2026-10-19
-
-Créé `docs/README.md` avec la procédure de mise à jour du dépôt privé de
-documentation, les vérifications Git et la règle d'absence de
-co-auteur Copilot.
+*Pour chaque nouvelle séance : ajouter une date, puis quelques lignes sur ce qui a été fait, appris et prévu.*
