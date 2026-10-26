@@ -1,4 +1,32 @@
 
+## État actuel — 26 octobre 2026
+
+- **Projet :** poursuite de l'apprentissage de React avec l'exercice `la-maison-jungle`.
+- **Étape actuelle :** interagir avec les composants grâce aux événements et à `useState`.
+- **Progression :** exercice sur `CareScale` et `Footer` terminé.
+
+## 2026-10-26 — React : événements, état et formulaires contrôlés
+
+**Fait**
+- Ajouté un `onClick` dans `CareScale` pour afficher le niveau de soin d'une plante.
+- Utilisé `careType` pour distinguer l'eau et la lumière.
+- Utilisé `scaleValue` pour traduire `1`, `2` et `3` en `peu`, `modérément` et `beaucoup`.
+- Compris qu'une fonction comme `handleClick` peut être déclarée dans un composant et appelée par un événement.
+- Compris la différence entre le JavaScript placé dans une fonction et le JSX retourné par le composant.
+- Ajouté un champ e-mail contrôlé dans `Footer` avec `value`, `onChange` et `useState`.
+- Utilisé `onBlur` pour vérifier que l'adresse saisie contient `@` lorsque l'utilisateur quitte le champ.
+- Observé la propagation d'un clic : un clic sur `CareScale` peut aussi déclencher le `onClick` de `PlantItem`.
+
+**À retenir**
+- `onClick={handleClick}` transmet une fonction à React ; `onClick={handleClick()}` l'exécuterait immédiatement.
+- Pour transmettre une valeur, on utilise une fonction fléchée, par exemple `onClick={() => handleClick(name)}`.
+- `onChange` met à jour la valeur d'un champ, tandis que `onBlur` se déclenche quand le champ perd le focus.
+- Un composant contrôlé garde la valeur du champ dans l'état React.
+
+**Suite**
+- Continuer le cours React et pratiquer les événements avec d'autres composants.
+- Revenir progressivement vers les fonctionnalités du projet Kasa.
+
 ## État actuel — 24 octobre 2026
 
 - **Projet :** poursuite de l'apprentissage de React avec l'exercice `la-maison-jungle`.
