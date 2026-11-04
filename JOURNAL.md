@@ -1,3 +1,88 @@
+## 2026-11-04 — Kasa : routage de base
+
+**Fait**
+- Installé `react-router-dom` dans le frontend Kasa.
+- Créé un routeur séparé dans `src/router/Router.jsx`.
+- Relié `App.jsx` au routeur.
+- Ajouté les routes `/`, `/housing/:id` et `*`.
+- Ajouté un `Header` et un `Footer` communs.
+
+**À retenir**
+- `Route` associe une URL à un composant.
+- `:id` représente un paramètre dynamique.
+- `Link` permet de naviguer sans recharger toute l'application.
+- `useParams()` permettra de récupérer l'identifiant du logement.
+
+**Vérifié**
+- `/` fonctionne.
+- `/housing/test` fonctionne.
+- Une URL inconnue affiche la page d'erreur.
+- Le frontend Kasa utilise son propre serveur.
+
+**Suite**
+- Vérifier les liens du Header et de la page d'erreur.
+- Commencer l'étape 3 : `Banner`, `Card` et API.
+
+## 2026-11-01 — JavaScript : fonctions, boucles et FizzBuzz
+
+Fait
+
+- Exercices sur `isValid` (admin toujours valide, user avec `qweasd`, puis `return false`) et `sumOfEvens` ; le `return` de la somme doit être après la boucle.
+    
+- FizzBuzz : tester 3 et 7 ensemble d’abord, puis les multiples séparément et renvoyer `String(int)` sinon. Boucler de 1 à `num` avec `fizzbuzz(i)` ; « Almost Fizz » concerne un nombre contenant 3, divisible ni par 3 ni par 7 (`String(int).includes('3')`). À retenir
+    
+- Dire simplement : « Je teste chaque valeur dans la boucle, dans l’ordre des conditions, puis je renvoie le résultat correspondant. » »## 2026-10-30 — Certification React et profils professionnels
+
+**Fait**
+- Terminé le parcours « React — Les fondamentaux » sur Coddy et obtenu le certificat. Ajouté la certification et son lien de vérification à mon profil OpenClassrooms.
+- Mis à jour mes profils LinkedIn et France Travail pour mettre en avant ma formation de Testeur Logiciel, mes compétences QA et web, mes projets et mes dépôts GitHub. Sur France Travail, supprimé les compétences sans lien avec mon parcours actuel.
+- Préparé un nouveau CV d’une page orienté QA junior, avec mes projets OpenClassrooms, mon expérience socio-éducative, ma formation et le certificat Coddy.
+
+**À retenir**
+- Le certificat Coddy est consultable en ligne et mes réalisations GitHub sont regroupées pour faciliter leur consultation.
+
+**Suite**
+- Ajouter le lien LinkedIn au profil GitHub et aux réalisations France Travail.
+
+
+## 2026-10-28 — React : lecture des composants et structure de l’application
+
+**Fait**
+- Travaillé la lecture du code dans l’ordre où il est écrit, en reprenant l’exemple d’une fonction `Header` puis du composant `App` qui l’utilise.
+- Revu le vocabulaire précis pour décrire une fonction, un composant, `return`, une balise HTML et `export default`.
+- Vérifié la cohérence du lexique afin que les explications permettent de reconnaître directement les éléments du code.
+- Inspecté l’exercice « Commencer avec react » sur StackBlitz : le bouton était présent dans `src/App.jsx`, mais `src/main.jsx` affichait `MyComponent`, qui rendait « Hello OpenClassrooms 👋 ».
+
+**À retenir**
+- Il faut suivre les instructions dans leur ordre et nommer les éléments comme ils apparaissent dans le code.
+- `main.jsx` choisit le composant affiché dans la page ; pour afficher le bouton de `App.jsx`, il faut rendre `<App />`.
+
+**Suite**
+- Commencer l’étude des états React avec `useState`.
+
+## 2026-10-29 — React : états, `useState` et rendu conditionnel
+
+**Fait**
+- Commencé la séance avec les états React et `useState` : `useState(0)` reçoit la valeur initiale et renvoie la valeur d’état actuelle ainsi que son setter.
+- Revu que chaque appel à `useState` possède son état et son setter indépendants ; un setter associé au mauvais état peut rester syntaxiquement valide tout en donnant un résultat incorrect.
+- Revu la règle de ne pas réaffecter directement une constante d’état : on demande une mise à jour avec le setter.
+- Relié les événements au rendu : une fonction fléchée dans `onClick` s’exécute au clic ; l’appel direct du setter pendant le rendu est une erreur classique.
+- Étudié l’état booléen comme interrupteur (`isOpen`), l’inversion avec `!` et le rendu conditionnel avec `null`.
+- Terminé un exercice Coddy sur les tâches : filtrage avec `filter`, affichage avec `map`, `key` basée sur l’identifiant, et badge conditionnel avec `&&`.
+- Ajouté au lexique les notions de liste filtrée, de `key` stable et de l’opérateur `%`, en énonçant les exemples de code.
+- Harmonisé `docs/Lexique.md` avec les définitions fournies : explication de `useState` dans l’ordre du code, états indépendants, booléen et rendu conditionnel. Ajouté une entrée lexicale autonome pour `null` et réparé la phrase abîmée dans « Hook React ».
+- Consolidé la méthode de verbalisation : suivre le code ligne par ligne, nommer les éléments tels qu’ils sont écrits (`Header`, `App`, `h1`, `div`, `return`, `export default`) et distinguer la déclaration d’une fonction de son rôle de composant.
+- Conservé les explications déjà cohérentes sur les props, `children` et les fonctions de rappel.
+
+**À retenir**
+- `useState(0)` passe `0` comme valeur initiale ; `count` est la valeur actuelle et `setCount` demande sa mise à jour.
+- `setCats` met à jour `cats` et `setDogs` met à jour `dogs`.
+- `null` dans le JSX indique à React de ne rien afficher à cet endroit.
+- Le point d’entrée détermine quel composant est affiché : ici, `main.jsx` doit rendre `<App />` pour montrer le bouton défini dans `App.jsx`.
+
+**Suite**
+- Modifier `src/main.jsx` dans StackBlitz pour rendre `<App />`, puis vérifier l’aperçu.
+- Continuer les exercices sur `useState`, les événements et le rendu conditionnel.
 
 ## État actuel — 26 octobre 2026
 

@@ -44,15 +44,15 @@ est initialisé et l'état de départ est sauvegardé.
 
 ## 2. Installer React Router et créer la structure des pages
 
--   [ ] Installer React Router conformément à la documentation et aux
+-   [x] Installer React Router conformément à la documentation et aux
     contraintes du projet.
--   [ ] Créer un composant dédié au routage.
--   [ ] Identifier et créer les pages nécessaires : accueil, détail d'un
+-   [x] Créer un composant dédié au routage.
+-   [x] Identifier et créer les pages nécessaires : accueil, détail d'un
     logement et erreur.
--   [ ] Mettre en place le header, le footer et le layout commun.
--   [ ] Définir les routes de l'application.
--   [ ] Prévoir la gestion des URL qui ne correspondent à aucune route.
--   [ ] Vérifier les liens et la navigation dans le navigateur.
+-   [x] Mettre en place le header, le footer et le layout commun.
+-   [x] Définir les routes de l'application.
+-   [x] Prévoir la gestion des URL qui ne correspondent à aucune route.
+-   [x] Vérifier les liens et la navigation dans le navigateur.
 
 **Critères de validation** - Chaque route prévue s'affiche. - Les
 éléments communs restent cohérents entre les pages. - Une URL inconnue

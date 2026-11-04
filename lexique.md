@@ -1,3 +1,116 @@
+## React Router et navigation
+
+### Single Page Application (SPA)
+
+Une SPA charge l'application principale une fois. Quand l'utilisateur
+change de page, React met à jour le contenu affiché sans recharger tout le
+document HTML.
+
+### Route
+
+Une route associe un chemin de l'URL à un composant React. Dans
+`<Route path="/housing/:id" element={<Housing />} />`, `path` indique le
+chemin reconnu et `element` indique le composant à afficher.
+
+### `BrowserRouter`
+
+`BrowserRouter` surveille l'URL du navigateur et permet à React Router de
+réagir lorsque cette URL change. Il doit englober les composants qui
+utilisent le routage.
+
+```jsx
+<BrowserRouter>
+  <App />
+</BrowserRouter>
+```
+
+On peut le renommer en `Router` lors de l'import :
+
+```jsx
+import { BrowserRouter as Router } from 'react-router-dom';
+```
+
+### `Routes`
+
+`Routes` regroupe les composants `Route`. React Router y cherche la route
+qui correspond à l'URL actuelle.
+
+```jsx
+<Routes>
+  <Route path="/" element={<Home />} />
+</Routes>
+```
+
+### `Link`
+
+`Link` crée un lien géré par React Router. Il change l'URL et affiche la
+route correspondante sans recharger toute l'application.
+
+```jsx
+<Link to="/">Accueil</Link>
+```
+
+`Link` est préférable à une balise `<a>` pour la navigation interne d'une
+SPA.
+
+### Route dynamique
+
+Une route dynamique contient un paramètre précédé de `:`. La valeur peut
+changer selon l'URL :
+
+```jsx
+<Route path="/housing/:id" element={<Housing />} />
+```
+
+Cette route correspond par exemple à `/housing/abc123` et
+`/housing/xyz456`.
+
+### `useParams`
+
+`useParams` est un hook React Router qui récupère les paramètres nommés
+d'une route dynamique.
+
+```jsx
+import { useParams } from 'react-router-dom';
+
+function Housing() {
+  const { id } = useParams();
+  return <h1>Logement {id}</h1>;
+}
+```
+
+Pour l'URL `/housing/abc123`, `id` vaut `'abc123'`.
+
+### Route de secours
+
+Une route avec `path="*"` correspond à toutes les URL qui n'ont pas trouvé
+de route plus précise. Elle permet d'afficher une page d'erreur :
+
+```jsx
+<Route path="*" element={<Error />} />
+```
+
+### Layout partagé
+
+Un layout partagé regroupe les éléments présents sur plusieurs pages,
+comme le `Header` et le `Footer`. Les routes changent alors principalement
+le contenu placé entre ces éléments.
+
+```jsx
+<Router>
+  <Header />
+  <Routes>{/* contenu variable */}</Routes>
+  <Footer />
+</Router>
+```
+
+### Routeur dédié
+
+Un routeur dédié est un composant séparé, par exemple `Router.jsx`, qui
+contient la configuration des routes. Cette organisation respecte la
+consigne Kasa et évite de mélanger le routage avec le point d'entrée
+`main.jsx`.
+
 ## Accolades JSX `{}`
 
 Dans le JSX, les accolades évaluent une expression JavaScript et affichent sa valeur. Sans accolades, le contenu est du texte littéral. Une expression peut être une variable, un calcul ou un appel de fonction ; une instruction comme `if` ou `for` ne s’écrit pas directement dans les accolades.
