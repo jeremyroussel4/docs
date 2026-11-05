@@ -36,7 +36,7 @@ ne relance pas l'initialisation à l'aveugle.
 -   [x] Examiner le code généré et identifier `src/`, `main.jsx`,
     `App.jsx` et `index.html`.
 -   [x] Initialiser Git et vérifier les fichiers ignorés.
--   [ ] Créer un premier commit lorsque le projet fonctionne.
+-   [x] Créer un premier commit lorsque le projet fonctionne.
 
 **Critères de validation** - L'application Vite/React démarre sans
 erreur bloquante. - La structure du projet est comprise. - Le dépôt Git
@@ -60,19 +60,19 @@ mène à la page d'erreur.
 
 ## 3. Créer la page d'accueil et afficher les logements
 
--   [ ] Étudier les données renvoyées par l'API.
--   [ ] Comprendre comment démarrer le backend fourni, à partir de son
+-   [x] Étudier les données renvoyées par l'API.
+-   [x] Comprendre comment démarrer le backend fourni, à partir de son
     README et des coding guidelines.
--   [ ] Vérifier que `http://localhost:8080/api/properties` renvoie les
+-   [x] Vérifier que `http://localhost:8080/api/properties` renvoie les
     données attendues.
--   [ ] Mettre en place la récupération des données depuis le front-end.
--   [ ] Gérer les états nécessaires, notamment le chargement et les
+-   [x] Mettre en place la récupération des données depuis le front-end.
+-   [x] Gérer les états nécessaires, notamment le chargement et les
     erreurs si pertinent.
--   [ ] Créer le composant `Banner`.
--   [ ] Créer le composant `Card`.
--   [ ] Afficher les cartes à partir des données de l'API.
--   [ ] Vérifier que les listes utilisent des clés React adaptées.
--   [ ] Comparer la page d'accueil aux maquettes Figma.
+-   [x] Créer le composant `Banner`.
+-   [x] Créer le composant `Card`.
+-   [x] Afficher les cartes à partir des données de l'API.
+-   [x] Vérifier que les listes utilisent des clés React adaptées.
+-   [x] Comparer la page d'accueil aux maquettes Figma.
 
 **Critères de validation** - Les logements sont récupérés et affichés
 depuis l'API locale. - Les cartes n'entraînent pas d'avertissement React

@@ -1,4 +1,145 @@
-## React Router et navigation
+
+
+### API
+
+Une API est une interface qui permet à une application de demander ou
+d'envoyer des données à un autre programme. Dans Kasa, le frontend demande
+la liste des logements à l'endpoint
+`http://localhost:8080/api/properties`.
+
+### `fetch`
+
+`fetch` envoie une requête HTTP depuis le navigateur. Il renvoie une
+promesse qui sera résolue lorsque le serveur répond.
+
+```js
+const response = await fetch(API_URL);
+```
+
+Ici, `fetch` contacte l'URL de l'API et `await` attend la réponse avant de
+continuer.
+
+### `async` et `await`
+
+Le mot-clé `async` indique qu'une fonction travaille de manière
+asynchrone et renvoie une promesse. `await` attend le résultat d'une
+promesse dans cette fonction sans bloquer le navigateur.
+
+```js
+export async function getProperties() {
+  const response = await fetch(API_URL);
+  return response.json();
+}
+```
+
+`getProperties` attend la réponse de l'API, puis convertit le corps JSON
+en données JavaScript.
+
+### `response.ok`
+
+`response.ok` indique si la réponse HTTP est considérée comme réussie.
+Dans Kasa, on vérifie cette valeur avant de lire les données :
+
+```js
+if (!response.ok) {
+  throw new Error('Impossible de récupérer les logements');
+}
+```
+
+Le `throw` transforme la réponse incorrecte en erreur que le composant
+`Home` pourra traiter.
+
+### `useEffect`
+
+`useEffect` permet d'exécuter un effet secondaire dans un composant, par
+exemple appeler une API après le premier affichage.
+
+```jsx
+useEffect(() => {
+  getProperties().then((data) => {
+    setProperties(data);
+    setLoading(false);
+  });
+}, []);
+```
+
+Le tableau vide `[]` indique que cet effet doit être lancé après le
+montage initial du composant, et non à chaque réaffichage.
+
+### État de chargement
+
+Un état de chargement indique que les données ne sont pas encore
+disponibles. Dans Kasa, `loading` commence à `true`, puis passe à `false`
+lorsque la requête est terminée.
+
+```jsx
+if (loading) {
+  return <p>Chargement des logements...</p>;
+}
+```
+
+Le rendu conditionnel évite d'essayer d'afficher les cartes avant la
+réception des données.
+
+### État d'erreur
+
+Un état d'erreur mémorise le problème rencontré pendant la requête. Le
+bloc `.catch()` reçoit l'erreur et déclenche `setError(error)`. Le
+composant peut ensuite afficher un message adapté :
+
+```jsx
+if (error) {
+  return <p>Une erreur est survenue.</p>;
+}
+```
+
+### Composant réutilisable
+
+Un composant réutilisable regroupe une interface qui peut être utilisée
+plusieurs fois avec des données différentes. Dans Kasa, `Card` décrit une
+carte de logement et reçoit le logement à afficher :
+
+```jsx
+<Card key={property.id} property={property} />
+```
+
+`Home` orchestre la liste, tandis que `Card` se concentre sur l'affichage
+d'un seul logement.
+
+### Image dynamique
+
+Un attribut JSX reçoit une expression JavaScript entre accolades. Dans
+Kasa, `src` utilise l'URL fournie par l'API et `alt` utilise le titre du
+logement :
+
+```jsx
+<img src={property.cover} alt={property.title} />
+```
+
+Chaque carte affiche ainsi sa propre image et son propre texte.
+
+### CSS responsive
+
+Le CSS responsive adapte l'affichage à la largeur de l'écran. Kasa
+utilise une grille de trois colonnes sur desktop, puis une seule colonne
+sur mobile avec une media query :
+
+```css
+.property-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+  .property-list {
+    grid-template-columns: 1fr;
+  }
+}
+```
+
+La media query remplace la règle desktop lorsque la largeur de l'écran
+est inférieure ou égale à `768px`.
+
 
 ### Single Page Application (SPA)
 

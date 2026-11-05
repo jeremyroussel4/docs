@@ -1,3 +1,45 @@
+## 2026-11-05 — Kasa : comprendre une mise en ligne avec GitHub Pages
+
+**Fait**
+- Examiné la possibilité de publier le frontend Kasa avec GitHub Pages.
+- Identifié le dépôt frontend `jeremyroussel4/kasa`.
+- Compris que GitHub Pages héberge les fichiers construits du frontend, mais ne lance pas automatiquement le backend.
+- Compris que l'URL `http://localhost:8080/api/properties` ne peut fonctionner que sur l'ordinateur qui lance localement le backend.
+- Identifié la nécessité d'un hébergement public séparé pour l'API et d'une configuration CORS adaptée.
+
+**À retenir**
+- Le frontend React et le backend sont deux applications distinctes.
+- Le dépôt GitHub du backend contient son code ; il ne constitue pas à lui seul un serveur accessible en ligne.
+- Une application publiée ne doit pas appeler `localhost` pour accéder à une API distante.
+
+**Suite**
+- Reprendre l'étape 4 avec le composant `Collapse`.
+
+## 2026-11-05 — Kasa : finalisation de la page d'accueil
+
+**Fait**
+- Récupéré les logements depuis l'API locale avec `getProperties()`.
+- Géré le chargement et les erreurs avec `useState` et `useEffect`.
+- Créé la bannière d'accueil avec son image de fond et son voile sombre.
+- Créé les cartes réutilisables affichant l'image et le titre de chaque logement.
+- Utilisé `key={property.id}` pour identifier chaque carte dans `map()`.
+- Adapté la page aux maquettes desktop et mobile : grille de trois cartes sur desktop et une carte par ligne sur mobile.
+- Intégré le logo dans le header et le footer, ainsi que la navigation et le pied de page responsive.
+- Remplacé les styles de démonstration Vite par les styles globaux et Kasa.
+
+**Vérifié**
+- Le build frontend passe avec `npm run build`.
+- Le lint passe avec `npm run lint`.
+- L'image, le titre et les données de chaque logement sont rendus depuis l'API.
+
+**À retenir**
+- `Home` orchestre les données et délègue l'affichage à `Banner` et `Card`.
+- `Card` reçoit un logement avec la prop `property`.
+- `map()` construit la liste des composants et `key` donne à React un identifiant stable.
+
+**Suite**
+- Reprendre l'étape 4 avec le composant `Collapse`.
+
 ## 2026-11-04 — Kasa : routage de base
 
 **Fait**
