@@ -6,6 +6,8 @@ Ce dépôt privé contient les documents de suivi et de formation associés
 - `JOURNAL.md` : résumé court des séances ;
 - `ROADMAP.md` : étapes et critères de validation ;
 - `lexique.md` : définitions simples et exemples concrets ;
+- `Revision-pedagogique-Kasa.md` : révision du projet sous forme de
+  questions-réponses ;
 - `consigne.md` : consignes du projet Kasa ;
 - `copilot-instructions.md` : consignes de collaboration.
 

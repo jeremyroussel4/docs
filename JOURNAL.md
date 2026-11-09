@@ -1,3 +1,77 @@
+## 2026-11-09 — Kasa : tests unitaires
+
+**Fait**
+- Installé Vitest, Testing Library et l'environnement `jsdom`.
+- Créé les tests de `Banner`, composant sans état.
+- Créé les tests de `Collapse`, composant avec état.
+- Ajouté les commandes `npm run test` et `npm run test:coverage`.
+- Documenté les tests dans le README du frontend.
+
+**Vérifié**
+- 5 tests passent.
+- La couverture atteint 100 % pour les composants testés.
+- Le lint et le build passent.
+
+**Suite**
+- L'étape 9 est terminée. Préparer l'étape 10 : refaire le parcours
+  principal, vérifier les derniers éléments et préparer la livraison.
+
+## 2026-11-09 — Kasa : galerie et fiche logement
+
+**Fait**
+- Relié les cartes à la route dynamique `/housing/:id`.
+- Récupéré le logement correspondant depuis l'API avec `useParams()`,
+  `useEffect()` et `find()`.
+- Créé la galerie avec navigation circulaire, compteur et boutons
+  masqués lorsqu'il n'y a qu'une seule photo.
+- Ajouté les informations du logement, l'hôte, la note, les tags et les
+  deux `Collapse` de la fiche.
+- Redirigé les identifiants invalides vers la page d'erreur.
+- Ajouté une ouverture progressive des `Collapse` avec CSS.
+
+**Vérifié**
+- `npm run lint` passe.
+- `npm run build` passe.
+
+**À retenir**
+- `useParams()` lit une valeur dynamique de l'URL.
+- `find()` sélectionne le logement demandé.
+- Le modulo `%` permet une navigation circulaire.
+- `transition` rend l'ouverture du `Collapse` progressive.
+
+**Suite**
+- Vérifier le rendu et les interactions dans le navigateur, puis
+  préparer les tests unitaires.
+
+## 2026-11-06 — Kasa : page À propos et composant Collapse
+
+**Fait**
+- Réorganisé les styles pour rapprocher chaque fichier CSS du composant ou de la page concernée.
+- Créé la route `/about` et la page À propos.
+- Ajouté l'image `banner-about.jpg` à la bannière grâce à une prop `image`.
+- Créé le composant réutilisable `Collapse`.
+- Utilisé `useState(false)` pour fermer chaque Collapse par défaut.
+- Utilisé un setter fonctionnel pour inverser l'état avec `setIsOpen((previous) => !previous)`.
+- Utilisé `children` pour transmettre le contenu placé entre les balises de `Collapse`.
+- Affiché les quatre sections Fiabilité, Respect, Service et Sécurité avec `map()` et une `key` stable.
+- Ajouté un bouton accessible avec `type="button"` et `aria-expanded`.
+- Ajouté le chevron CSS, sa rotation et les styles responsive desktop/mobile.
+- Remplacé les textes de travail par les textes fournis pour la page À propos.
+
+**Vérifié**
+- Le build frontend passe avec `npm run build`.
+- Le lint passe avec `npm run lint`.
+- Chaque Collapse est fermé au départ et peut être ouvert ou fermé au clic.
+
+**À retenir**
+- `Collapse` gère son propre état local.
+- `title` représente le titre de la barre et `children` représente son contenu.
+- `map()` permet de réutiliser le même composant pour les quatre sections.
+- Le bouton est préférable à un élément non interactif pour une commande au clavier.
+
+**Suite**
+- Étudier puis créer la galerie d'images de la page détail.
+
 ## 2026-11-05 — Kasa : comprendre une mise en ligne avec GitHub Pages
 
 **Fait**

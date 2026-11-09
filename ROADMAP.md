@@ -9,15 +9,15 @@
 
 ## 0. Préparation et compréhension
 
--   [ ] Lire l'énoncé complet du projet et les coding guidelines.
--   [ ] Parcourir les maquettes Figma et le prototype ; repérer les
+-   [x] Lire l'énoncé complet du projet et les coding guidelines.
+-   [x] Parcourir les maquettes Figma et le prototype ; repérer les
     pages, composants, états et animations.
 -   [x] Vérifier la structure du dossier `kasa` et déterminer si Vite a
     déjà été initialisé.
--   [ ] Vérifier que `consigne.md`, `AGENTS.md` et
+-   [x] Vérifier que `consigne.md`, `AGENTS.md` et
     `.github/copilot-instructions.md` sont à la racine / aux
     emplacements attendus.
--   [ ] Noter les questions à poser au mentor.
+-   [x] Noter les questions à poser au mentor.
 
 **Critères de validation** - Je peux expliquer les principales
 fonctionnalités demandées. - Je sais si le projet Vite existe déjà et je
@@ -81,13 +81,13 @@ pertinentes.
 
 ## 4. Créer le composant Collapse
 
--   [ ] Repérer le comportement et l'animation attendus dans le
+-   [x] Repérer le comportement et l'animation attendus dans le
     prototype Figma.
--   [ ] Créer un composant réutilisable.
--   [ ] Faire en sorte qu'il soit fermé par défaut.
--   [ ] Implémenter l'ouverture et la fermeture au clic.
--   [ ] Ajouter les animations CSS attendues.
--   [ ] Vérifier le comportement au clavier et les attributs
+-   [x] Créer un composant réutilisable.
+-   [x] Faire en sorte qu'il soit fermé par défaut.
+-   [x] Implémenter l'ouverture et la fermeture au clic.
+-   [x] Ajouter les animations CSS attendues.
+-   [x] Vérifier le comportement au clavier et les attributs
     d'accessibilité pertinents.
 
 **Critères de validation** - Le Collapse commence fermé. - Un clic
@@ -96,18 +96,18 @@ conformes au prototype.
 
 ## 5. Créer la galerie / le diaporama
 
--   [ ] Étudier la maquette et le prototype de la galerie.
--   [ ] Créer un composant réutilisable pour les photos d'un logement.
--   [ ] Afficher la photo correspondant à l'état courant.
--   [ ] Implémenter les boutons précédent et suivant.
--   [ ] Vérifier la navigation circulaire : précédent depuis la première
+-   [x] Étudier la maquette et le prototype de la galerie.
+-   [x] Créer un composant réutilisable pour les photos d'un logement.
+-   [x] Afficher la photo correspondant à l'état courant.
+-   [x] Implémenter les boutons précédent et suivant.
+-   [x] Vérifier la navigation circulaire : précédent depuis la première
     photo affiche la dernière, et suivant depuis la dernière affiche la
     première.
--   [ ] Masquer les commandes de navigation lorsqu'il n'y a qu'une seule
+-   [x] Masquer les commandes de navigation lorsqu'il n'y a qu'une seule
     photo.
--   [ ] Respecter la hauteur de galerie prévue ; centrer et recadrer les
+-   [x] Respecter la hauteur de galerie prévue ; centrer et recadrer les
     images.
--   [ ] Vérifier les indicateurs de position selon les consignes et la
+-   [x] Vérifier les indicateurs de position selon les consignes et la
     maquette.
 
 **Critères de validation** - La galerie fonctionne à ses deux extrémités
@@ -116,14 +116,14 @@ rendu respecte la maquette.
 
 ## 6. Créer la page de détail d'un logement
 
--   [ ] Récupérer les informations du logement à partir de son
+-   [x] Récupérer les informations du logement à partir de son
     identifiant et de l'API.
--   [ ] Afficher les informations prévues dans la maquette.
--   [ ] Intégrer la galerie.
--   [ ] Réutiliser le composant Collapse pour les sections concernées.
--   [ ] Relier les cartes de la page d'accueil à la page de détail
+-   [x] Afficher les informations prévues dans la maquette.
+-   [x] Intégrer la galerie.
+-   [x] Réutiliser le composant Collapse pour les sections concernées.
+-   [x] Relier les cartes de la page d'accueil à la page de détail
     correspondante.
--   [ ] Gérer le cas d'un identifiant de logement invalide et rediriger
+-   [x] Gérer le cas d'un identifiant de logement invalide et rediriger
     vers la page d'erreur.
 
 **Critères de validation** - Cliquer sur une carte ouvre le bon
@@ -132,11 +132,11 @@ l'API. - Un identifiant invalide mène à la page d'erreur.
 
 ## 7. Finaliser la page d'erreur et la navigation
 
--   [ ] Vérifier le design de la page d'erreur.
--   [ ] Tester une URL inconnue.
--   [ ] Tester un identifiant de logement inexistant.
--   [ ] Vérifier les liens de retour vers l'accueil.
--   [ ] Vérifier les comportements de navigation dans les cas limites.
+-   [x] Vérifier le design de la page d'erreur.
+-   [x] Tester une URL inconnue.
+-   [x] Tester un identifiant de logement inexistant.
+-   [x] Vérifier les liens de retour vers l'accueil.
+-   [x] Vérifier les comportements de navigation dans les cas limites.
 
 **Critères de validation** - Les erreurs de route et d'identifiant sont
 gérées conformément aux consignes. - L'utilisateur peut revenir à
@@ -144,31 +144,35 @@ l'accueil.
 
 ## 8. Responsive, animations et finitions
 
--   [ ] Comparer les pages aux maquettes Figma.
--   [ ] Vérifier les principales tailles d'écran et corriger les
+-   [x] Comparer les pages aux maquettes Figma.
+-   [x] Vérifier les principales tailles d'écran et corriger les
     débordements.
--   [ ] Comparer les animations CSS au prototype.
--   [ ] Vérifier les états des boutons, Collapse et galerie.
--   [ ] Vérifier les erreurs et avertissements dans la console.
--   [ ] Vérifier l'accessibilité de base : structure des titres, textes
+-   [x] Comparer les animations CSS au prototype.
+-   [x] Vérifier les états des boutons, Collapse et galerie.
+-   [x] Vérifier les erreurs et avertissements dans la console.
+-   [x] Vérifier l'accessibilité de base : structure des titres, textes
     alternatifs, focus et commandes utilisables au clavier.
--   [ ] Corriger les détails visuels restants.
+-   [x] Corriger les détails visuels restants.
 
 **Critères de validation** - Le rendu est cohérent avec les maquettes
 sur les tailles d'écran pertinentes. - Les interactions et animations
 attendues fonctionnent. - Aucune erreur ou alerte importante n'est
 laissée sans explication.
 
+**Choix technique** - Sass a été étudié comme ressource complémentaire,
+mais n'est pas utilisé dans Kasa car il est facultatif. Le projet
+conserve du CSS classique organisé par composant.
+
 ## 9. Tests unitaires
 
--   [ ] Lire les consignes de test du projet et choisir les outils
+-   [x] Lire les consignes de test du projet et choisir les outils
     compatibles avec les dépendances autorisées.
--   [ ] Identifier au moins un composant avec état et un composant sans
+-   [x] Identifier au moins un composant avec état et un composant sans
     état à tester.
--   [ ] Écrire des tests pour le rendu et les comportements pertinents.
--   [ ] Tester les cas limites importants.
--   [ ] Exécuter les tests et corriger les échecs.
--   [ ] Vérifier une couverture d'au moins 80 % pour chacun des
+-   [x] Écrire des tests pour le rendu et les comportements pertinents.
+-   [x] Tester les cas limites importants.
+-   [x] Exécuter les tests et corriger les échecs.
+-   [x] Vérifier une couverture d'au moins 80 % pour chacun des
     composants testés, conformément à l'énoncé.
 
 **Critères de validation** - Les tests passent. - Un composant avec état
@@ -181,8 +185,8 @@ atteint au moins 80 % de couverture.
 -   [ ] Vérifier les routes, l'API, les pages d'erreur, la galerie et
     les Collapse.
 -   [ ] Vérifier le responsive et les animations.
--   [ ] Relancer les tests et contrôler la couverture.
--   [ ] Vérifier l'état Git, le dépôt distant et les derniers commits.
+-   [x] Relancer les tests et contrôler la couverture.
+-   [x] Vérifier l'état Git, le dépôt distant et les derniers commits.
 -   [ ] Vérifier les consignes de remise du projet sur OpenClassrooms.
 
 **Critères de validation** - Le projet fonctionne, les tests passent et
@@ -193,13 +197,12 @@ changements attendus et l'historique est compréhensible.
 
 ## État actuel du projet
 
--   **Étape actuelle :** initialisation de l'application et préparation
-    de l'API locale.
--   **Dernière étape vérifiée :** l'application Vite/React compile et
-    répond sur son serveur de développement local ; le backend officiel
-    est séparé et son endpoint `/api/properties` répond sur le port 8080.
--   **Prochaine action :** créer la structure du routage et des pages,
-    puis effectuer le premier commit lorsque cet état sera prêt.
+-   **Étape actuelle :** vérification finale dans le navigateur et
+    préparation de la livraison.
+-   **Dernière étape vérifiée :** tests, couverture à 100 %, lint, build,
+    état Git, dépôt distant configuré et derniers commits contrôlés.
+-   **Prochaine action :** refaire le parcours principal dans le
+    navigateur, puis vérifier les consignes de remise.
 -   **Blocages / questions :** aucun blocage identifié.
 
 ## Règle de mise à jour

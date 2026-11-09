@@ -450,6 +450,130 @@ Notes classées par sujet pour retrouver les parcours Coddy utiles au projet Kas
     - Carte d’invitation de mariage
     - Notification flottante
 
+Programme
+01
+Maîtrise des sélecteurs – Combinaisons
+6
+5
+01
+Introduction
+02
+Sélecteur de descendant
+03
+Sélecteur d'enfant
+04
+Sélecteur de frère adjacent
+05
+Sélecteur de frère général
+06
+Défi récapitulatif
+02
+Pseudo-classes interactives
+5
+4
+01
+Pseudo-classes
+02
+Effets de survol
+03
+Effets de focus
+04
+Styles actifs
+05
+Défi récapitulatif
+03
+Pseudo-classes structurelles
+5
+4
+01
+Pseudo-classes structurelles
+02
+Cibler le premier enfant
+03
+Cibler le dernier enfant
+04
+La puissance des motifs : utiliser nth-child
+05
+Défi récapitulatif
+04
+Projet de menu déroulant
+4
+4
+01
+Ajouter le sous-menu
+02
+Afficher le sous-menu
+03
+Plus de styles
+04
+Input et bouton
+05
+Effets visuels
+5
+5
+01
+Dégradés
+02
+Filtres CSS
+03
+Transformations
+04
+Transitions et effets de survol
+05
+Défi récapitulatif
+06
+Landing Page
+5
+5
+01
+Styler la section d'en-tête
+02
+Styler le bouton
+03
+Mise en page de la section
+04
+Mise en page des cartes
+05
+Ajouter les touches finales
+07
+Construire avec CSS Grid
+4
+4
+01
+Les bases de Grid
+02
+Placement d'éléments Grid-row
+03
+Zones nommées
+04
+Défi récapitulatif
+08
+Site web Flavor Fiesta
+4
+4
+01
+Configuration de la grille
+02
+En-tête
+03
+La partie principale
+04
+Pied de page
+09
+Défis finaux
+5
+5
+01
+Mise en évidence du menu actif
+02
+Lignes de tableau en zèbre
+03
+Effet de survol de bouton
+04
+Mise en page de cartes en Grid
+05
+Image Hero floutée
+
 ## Frontend
 
 ### Entrée 1 — Practical Frontend

@@ -140,6 +140,149 @@ sur mobile avec une media query :
 La media query remplace la règle desktop lorsque la largeur de l'écran
 est inférieure ou égale à `768px`.
 
+### Sass
+
+Sass est une extension de CSS qui ajoute notamment les variables,
+l'imbrication et les mixins. Sass est facultatif pour Kasa ; le projet
+utilise donc du CSS classique séparé par composant.
+
+### Composant `Collapse`
+
+Un `Collapse` affiche un titre et révèle ou masque un contenu. Il est
+réutilisable car son titre et son contenu arrivent par des props.
+
+```jsx
+<Collapse title="Description">
+  <p>Un logement agréable.</p>
+</Collapse>
+```
+
+### État booléen d'ouverture
+
+Dans `Collapse`, `false` représente l'état fermé et `true` représente
+l'état ouvert :
+
+```jsx
+const [isOpen, setIsOpen] = useState(false);
+```
+
+### Bascule d'état (*toggle*)
+
+Une bascule inverse une valeur booléenne à chaque clic. Le setter
+fonctionnel reçoit la valeur précédente :
+
+```jsx
+setIsOpen((previous) => !previous);
+```
+
+La séquence est `false → true → false`.
+
+### `aria-expanded`
+
+`aria-expanded` indique aux technologies d'assistance si une zone
+contrôlée est ouverte ou fermée :
+
+```jsx
+<button type="button" aria-expanded={isOpen}>
+  Description
+</button>
+```
+
+### Chevron CSS
+
+Un chevron peut être créé avec deux bordures d'un élément carré.
+`transform: rotate()` change sa direction lorsque le Collapse s'ouvre.
+
+```css
+.collapse__chevron {
+  border-top: 3px solid #fff;
+  border-right: 3px solid #fff;
+  transform: rotate(135deg);
+}
+```
+
+### `transition` CSS
+
+`transition` rend une modification de style progressive. Dans Kasa, elle
+adoucit la rotation du chevron :
+
+```css
+transition: transform 0.2s ease;
+```
+
+### Bouton accessible
+
+Une action d'ouverture doit utiliser un vrai élément `<button>`. Le
+navigateur lui donne un comportement clavier standard et
+`aria-expanded` décrit son état.
+
+### Animation d'ouverture
+
+Le contenu du `Collapse` reste dans le DOM. CSS anime sa hauteur avec
+`grid-template-rows`, de `0fr` à `1fr`, au lieu de l'afficher
+instantanément.
+
+```css
+.collapse__content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
+.collapse--open .collapse__content {
+  grid-template-rows: 1fr;
+}
+```
+
+### Galerie
+
+La galerie reçoit un tableau `pictures` et affiche l'image correspondant
+à `currentIndex`. Les boutons précédent et suivant modifient cet index.
+
+```jsx
+<Gallery pictures={property.pictures} title={property.title} />
+```
+
+### Navigation circulaire
+
+L'opérateur `%` permet de revenir au début ou à la fin du tableau :
+
+```js
+(currentIndex + 1) % pictures.length
+(currentIndex - 1 + pictures.length) % pictures.length
+```
+
+### `useParams`
+
+`useParams` récupère le paramètre dynamique de la route. Dans
+`/housing/:id`, `id` correspond à l'identifiant présent dans l'URL.
+
+```jsx
+const { id } = useParams();
+```
+
+### `useNavigate`
+
+`useNavigate` permet de changer de route depuis un composant. Dans Kasa,
+il redirige vers la page d'erreur si l'identifiant du logement n'existe
+pas.
+
+```jsx
+navigate("/error", { replace: true });
+```
+
+### `find`
+
+`find` cherche le premier élément qui respecte une condition. `Housing`
+l'utilise pour trouver le logement correspondant à l'identifiant de
+l'URL.
+
+```js
+const selectedProperty = properties.find(
+  (propertyItem) => propertyItem.id === id,
+);
+```
+
 
 ### Single Page Application (SPA)
 
