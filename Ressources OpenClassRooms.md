@@ -3,6 +3,9 @@
 Cours utiles pour le projet Kasa et pour la progression en React, CSS,
 accessibilite et tests.
 
+ressources coddy
+
+https://coddy.tech/docs/fr
 ## Creer une application React multipages avec React Router
 
 ### Partie 1 — Configurer React Router

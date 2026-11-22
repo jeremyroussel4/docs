@@ -66,6 +66,9 @@ useEffect(() => {
 Le tableau vide `[]` indique que cet effet doit être lancé après le
 montage initial du composant, et non à chaque réaffichage.
 
+### Bundler
+
+Un bundler est un outil qui prépare et organise les ressources d'une application pour qu'elles puissent être utilisées efficacement par le navigateur.
 ### État de chargement
 
 Un état de chargement indique que les données ne sont pas encore

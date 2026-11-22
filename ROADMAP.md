@@ -181,13 +181,13 @@ atteint au moins 80 % de couverture.
 
 ## 10. Vérification finale et livraison
 
--   [ ] Refaire le parcours principal dans le navigateur.
--   [ ] Vérifier les routes, l'API, les pages d'erreur, la galerie et
+-   [x] Refaire le parcours principal dans le navigateur.
+-   [x] Vérifier les routes, l'API, les pages d'erreur, la galerie et
     les Collapse.
--   [ ] Vérifier le responsive et les animations.
+-   [x] Vérifier le responsive et les animations.
 -   [x] Relancer les tests et contrôler la couverture.
 -   [x] Vérifier l'état Git, le dépôt distant et les derniers commits.
--   [ ] Vérifier les consignes de remise du projet sur OpenClassrooms.
+-   [x] Vérifier les consignes de remise du projet sur OpenClassrooms.
 
 **Critères de validation** - Le projet fonctionne, les tests passent et
 les exigences de l'énoncé ont été vérifiées. - Le dépôt contient les
