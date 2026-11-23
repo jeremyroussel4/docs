@@ -146,11 +146,15 @@ La route `/` correspond à l'accueil, `/about` à la page À propos et `/housing
 
 Le `:id` représente une valeur variable dans l'adresse.
 
-[ÉCRAN : ouvrir `src/pages/Housing/Housing.jsx` et montrer `useParams`, `find` et `useNavigate`.]
+[ÉCRAN : ouvrir `src/pages/Housing/Housing.jsx` et montrer `useParams`, `find` et `<Navigate>`.]
 
 Dans Housing, `useParams` récupère l'ID présent dans l'URL pour le comparer aux identifiants des logements dans `properties`.
 
-`find` permet de retrouver le logement correspondant. Si l'ID n'est pas trouvé, `useNavigate` sert à rediriger vers la page d'erreur.
+`find` permet de retrouver le logement correspondant. Si l'ID n'est pas trouvé, j'active un état `notFound`, puis je retourne `<Navigate to="/error" replace />`. Cette redirection remplace l'adresse invalide dans l'historique.
+
+Au démarrage du composant, `property` vaut `null`, car les données ne sont pas encore disponibles. J'ajoute donc une garde qui affiche rien tant que le logement n'a pas été trouvé. Cela évite notamment d'essayer d'accéder à `property.pictures` avant la fin de la récupération.
+
+Lorsque l'identifiant change, `useEffect` réinitialise aussi les états `loading`, `error`, `notFound` et `property` avant de relancer la requête. Ainsi, chaque nouvelle recherche repart d'un état propre et ne conserve pas temporairement les données ou l'erreur précédentes.
 
 La route `*` permet aussi d'afficher la page d'erreur lorsqu'une adresse ne correspond à aucune route prévue.
 
@@ -162,7 +166,7 @@ Après avoir expliqué comment le site récupère et affiche les données, et co
 
 [ÉCRAN : réafficher le PowerPoint sur la diapositive 7 — « Vérifier l'application ».]
 
-J'ai  mis en place des tests unitaires pour plusieurs composants : Banner, Collapse et Gallery.
+J'ai mis en place des tests unitaires pour plusieurs composants : Banner, Collapse et Gallery.
 
 Je vais prendre la galerie comme exemple, parce que ses tests permettent de vérifier à la fois l'affichage initial, les changements de photo et le cas où il n'y a qu'une seule image.
 
@@ -191,6 +195,8 @@ Le lancement des tests permet de vérifier que les scénarios prévus passent bi
 [ACTION : si le rapport est prêt et que le temps le permet, lancer `npm run test:coverage`. Ne pas annoncer de chiffre sans avoir vérifié le résultat actuel.]
 
 Le rapport de couverture permet de voir quelles parties du code sont parcourues par les tests. Les consignes demandent au moins 80 % de couverture pour chaque composant testé. 
+
+J’ai aussi créé un test pour Housing : avec un identifiant inexistant, je vérifie que l’application affiche bien la page 404.
 
 ## Animations CSS et responsive
 
