@@ -2,37 +2,35 @@
 
 Ce journal garde une trace des séances, des décisions, des vérifications et des prochaines actions. Il ne sert pas à recopier le scénario.
 
-## Modèle de séance
+### 2026-11-29 — Création du dossier et premier survol
 
-### AAAA-MM-JJ — Sujet de la séance
+Création du dossier `menu-maker-qwenta` et rassemblement des documents du projet, puis premier survol du scénario, des spécifications, du modèle technique et de plusieurs user stories. Les livrables sont repérés ; aucun choix technique n’est arrêté. Survol réalisé avec Copilot à la demande « ok, tu vois je dois commencer mon projet 9 d'openclassrooms, je te laisse un peu regarder tout cela » ; la synthèse des livrables et de la prochaine étape a été vérifiée dans les documents, sans reprendre de choix techniques. Prochaine étape : explorer la maquette Figma avec les user stories P1 et noter les questions à clarifier.
 
-**Fait**
-- À compléter.
 
-**Vérifié**
-- À compléter : préciser ce qui a réellement été consulté ou contrôlé.
 
-**À retenir / décisions**
-- À compléter.
 
-**Questions à vérifier dans les cours ou auprès du mentor**
-- À compléter.
 
-**Suite**
-- À compléter.
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Modèle d’entrée
+
+Une entrée par date, sous la forme `AAAA-MM-JJ — Résumé`, en plaçant chaque nouvelle entrée avant les plus anciennes. En quelques phrases, noter le travail effectué, les vérifications ou décisions importantes et la prochaine étape.
 
 ## Suivi de l’utilisation de l’IA
 
 À renseigner lorsqu’un outil d’IA est utilisé pour le projet, conformément aux consignes de la section « IA et développement » d’OpenClassrooms.
 
-- **Date et tâche :**
-- **Outil utilisé :**
-- **Demande ou prompt :**
-- **Réponse ou élément réutilisé :**
-- **Vérifications effectuées :**
-- **Modifications, corrections ou éléments écartés :**
-- **Résultat final :**
+Inclure dans l’entrée du jour le nom de l’outil, la demande, l’apport réutilisé et les vérifications effectuées.
 
 ## Séances
-
-*Aucune séance de travail n’est consignée ici pour le moment. Duplique le modèle ci-dessus après une séance réelle.*

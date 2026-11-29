@@ -29,12 +29,16 @@
 - [ ] Comprendre les enchaînements d’écrans de la maquette.
 - [ ] Relier les user stories, les spécifications fonctionnelles, le modèle technique et la présentation.
 - [ ] Noter les questions de compréhension à vérifier.
+- [ ] Relever les premiers besoins techniques et les solutions possibles, sans arrêter les choix.
+- [ ] Esquisser quelques tâches techniques à partir des user stories P1 pour amorcer le Kanban.
 
 **Ressource indiquée dans le scénario :** [Prenez en main Figma](https://openclassrooms.com/fr/courses/7342806-creez-une-maquette-pour-le-developpement-web/7458079-prenez-en-main-figma).
 
-**Critère de validation :** le but du Menu Maker et les documents disponibles peuvent être expliqués simplement.
+**Critère de validation :** le but du Menu Maker et les documents disponibles peuvent être expliqués simplement ; une première ébauche des besoins techniques et quelques tâches Kanban sont prêtes à être approfondies.
 
 ## 2. Mettre en place un système de veille
+
+**Prérequis indiqué dans le scénario :** avoir commencé les spécifications techniques et le Kanban. Les premières pistes et tâches sont donc amorcées à l’étape 1, puis la veille aide à les vérifier et à les affiner.
 
 - [ ] Définir l’axe lié au projet Menu Maker : technologies et notions utiles aux choix techniques.
 - [ ] Définir l’axe général du développement web : frameworks, bibliothèques, accessibilité et sécurité.
