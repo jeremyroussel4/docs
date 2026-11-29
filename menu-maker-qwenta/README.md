@@ -1,43 +1,35 @@
 # Menu Maker by Qwenta
 
-Documentation du projet OpenClassrooms « Planifiez le développement du site de votre client ».
+Documentation personnelle pour le projet OpenClassrooms [Planifiez le développement du site de votre client](https://openclassrooms.com/fr/paths/902/projects/1156). Les consignes de la plateforme et les documents fournis avec le projet restent les références officielles.
 
-## Projet et documents de référence
+## Suivi du projet
 
-- [Scénario et étapes du projet](01-projet/scenario.md)
-- [Spécifications fonctionnelles](01-projet/sources/specifications-fonctionnelles.pdf)
-- [Cartes des besoins — export Notion](01-projet/user-stories/export-notion.zip)
-- [Lien Notion](01-projet/user-stories/lien-notion.md)
-- [Modèle de spécifications techniques](01-projet/sources/modele-specifications-techniques.odt)
-- [Présentation de Soufiane](01-projet/sources/presentation-soufiane.pptx)
+- [ROADMAP.md](ROADMAP.md) — étapes et livrables du scénario.
+- [JOURNAL.md](JOURNAL.md) — séances, vérifications, décisions et usage de l’IA.
+- [lexique.md](lexique.md) — termes du scénario, à compléter après les cours.
+- [veille.md](veille.md) — axes et sources de veille demandés.
 
-## Cours et ressources, par thème
 
-Les fichiers de cours sont des fiches ou des listes de chapitres. Pour le contenu complet, suivre les liens OpenClassrooms présents dans chaque fichier.
+## Coordination avec l’IA
 
-### Gestion de projet, spécifications et Kanban
+- [copilot-instructions.md](copilot-instructions.md) — rôle de l’IA, sources de référence et règles pour relier les documents.
 
-- [Gérez votre projet informatique facilement](02-cours/gestion-de-projet/gerer-projet-informatique.md)
-- [Domain-Driven Design](02-cours/gestion-de-projet/domain-driven-design.md)
-- [Pilotez vos projets de développement en mode Agile](02-cours/gestion-de-projet/pilotez-projets-mode-agile.md)
-- [Devenez développeur agile](02-cours/gestion-de-projet/developpeur-agile.md)
-- [Utilisez la méthode Kanban](02-cours/gestion-de-projet/methode-kanban.md)
+## Documents du projet
 
-### Présentation
+- [Scénario](scenario.md)
+- [Spécifications fonctionnelles](sources_specifications-fonctionnelles.pdf)
+- [Modèle de spécifications techniques](sources_modele-specifications-techniques.odt)
+- [Présentation de Soufiane](sources_presentation-soufiane.pptx)
+- [User stories et export Notion](user-stories/)
 
-- [Donnez une présentation en entreprise](02-cours/presentation/presentation-en-entreprise.md)
+## Cours OpenClassrooms
 
-### Point carrière
+Les fichiers ci-dessous sont des fiches de référence. Le contenu complet, les vidéos et les exercices se trouvent sur les pages OpenClassrooms liées dans chaque fichier. Après lecture des cours, leurs recommandations pourront être ajoutées au roadmap, au journal ou au lexique, en les distinguant des exigences officielles du scénario.
 
-- [Créez un CV professionnel](02-cours/carriere/cv-professionnel.md)
-
-## Repères dans le scénario
-
-- **Étape 1 — documents du projet :** scénario et documents de référence ci-dessus.
-- **Étape 2 — veille :** le cours est lié dans [le scénario](01-projet/scenario.md).
-- **Étape 3 — besoins techniques :** gestion de projet et Domain-Driven Design.
-- **Étapes 4 et 5 — Kanban et découpage :** Agile, Kanban et gestion de projet.
-- **Étape 6 — présentation :** présentation en entreprise.
-- **Point carrière :** ressource CV.
-
-Les fiches de cours sont séparées du scénario afin de distinguer les ressources pédagogiques des consignes du projet.
+- [Gérer un projet informatique](cours_gerer-projet-informatique.md)
+- [Domain-Driven Design](cours_domain-driven-design.md)
+- [Piloter des projets de développement en mode Agile](cours_pilotez-projets-mode-agile.md)
+- [Devenir développeur agile](cours_developpeur-agile.md)
+- [Méthode Kanban](cours_methode-kanban.md)
+- [Présentation en entreprise](cours_presentation-en-entreprise.md)
+- [CV professionnel — point carrière](cours_cv-professionnel.md)
