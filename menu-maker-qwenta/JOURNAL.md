@@ -2,6 +2,14 @@
 
 Ce journal garde une trace des séances, des décisions, des vérifications et des prochaines actions. Il ne sert pas à recopier le scénario.
 
+### 2026-12-01 — Backlog Kanban et prochaine étape
+
+Revue du tableau Trello avec Copilot à la demande de l’utilisateur. Le tableau contient 30 cartes dans « À faire » et les quatre colonnes demandées. Le tutoriel du mentor précise que le Kanban est un backlog du développement futur : le Projet 9 est une simulation de préparation et de planification, sans développement réel du site. L’utilisateur confirme que les 30 cartes sont renseignées ; deux cartes ont également été contrôlées. Après relecture du scénario, le découpage est suivi comme une première version, car l’étape 5 demande des spécifications techniques finalisées ou suffisamment avancées avant sa validation. Les rubriques techniques des cartes resteront à valider et ajuster après les recherches et les choix proposés.
+
+La prochaine action est de rechercher et justifier des solutions envisagées dans les spécifications techniques et la veille, puis de finaliser le Kanban. Il ne s’agit pas d’installer les technologies ni de développer le site. Le tableau Trello apparaissait public lors de la vérification ; confirmer si cette visibilité est voulue.
+
+**Utilisation de l’IA :** Copilot a aidé à interpréter le tutoriel du mentor et le scénario, vérifier deux cartes et mettre à jour le suivi. Aucune carte Trello n’a été modifiée.
+
 ### 2026-11-29 — Création du dossier et premier survol
 
 Création du dossier `menu-maker-qwenta` et rassemblement des documents du projet, puis premier survol du scénario, des spécifications, du modèle technique et de plusieurs user stories. Les livrables sont repérés ; aucun choix technique n’est arrêté. Survol réalisé avec Copilot à la demande « ok, tu vois je dois commencer mon projet 9 d'openclassrooms, je te laisse un peu regarder tout cela » ; la synthèse des livrables et de la prochaine étape a été vérifiée dans les documents, sans reprendre de choix techniques. Prochaine étape : explorer la maquette Figma avec les user stories P1 et noter les questions à clarifier.

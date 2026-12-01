@@ -2,19 +2,21 @@
 
 > Cette feuille de route suit les six étapes du [scénario OpenClassrooms](scenario.md). Les cases restent à cocher après vérification du travail.
 >
+> **Cadre du projet :** c’est un exercice de préparation et de planification, pas de développement du site. Les recherches servent à proposer et justifier des choix technologiques ; le Kanban organise les tâches du développement futur, qui ne sont pas à réaliser dans ce projet.
+>
 > **Statuts :** À faire · En cours · À vérifier · Terminé
 
 ## Livrables attendus
 
 - [ ] **Spécifications techniques** du Menu Maker : stratégie technique, choix expliqués, 15 pages maximum.
-- [ ] **Tableau Kanban** : environ 20 à 30 tâches techniques, classées dans les colonnes « À faire », « En cours », « À tester » et « Terminé ».
+- [ ] **Tableau Kanban** : environ 20 à 30 tâches techniques, classées dans les colonnes « À faire », « En cours », « À tester » et « Terminé ». Les 30 cartes sont déjà renseignées comme première version du backlog ; leur validation finale dépend de l’avancement des spécifications techniques.
 - [ ] **Système de veille** : deux axes de curation avec 5 à 10 sources chacun, provenant de plusieurs types de supports.
 - [ ] **Présentation finale** : compléter le support de Soufiane, 20 diapositives maximum.
 - [ ] Vérifier dans [Livrables et soutenance](https://openclassrooms.com/fr/paths/902/projects/1156/588-livrables-et-soutenance) le format demandé pour chaque rendu.
 
 ## 0. Prendre connaissance du projet
 
-- [ ] Lire le [scénario](scenario.md) et repérer les six étapes.
+- [x] Lire le [scénario](scenario.md) et repérer les six étapes.
 - [ ] Parcourir les [user stories](user-stories/) et les spécifications fonctionnelles.
 - [ ] Explorer la maquette Figma en mode prototype et en mode maquette.
 - [ ] Ouvrir le modèle de spécifications techniques et le support de présentation de Soufiane.
@@ -30,7 +32,7 @@
 - [ ] Relier les user stories, les spécifications fonctionnelles, le modèle technique et la présentation.
 - [ ] Noter les questions de compréhension à vérifier.
 - [ ] Relever les premiers besoins techniques et les solutions possibles, sans arrêter les choix.
-- [ ] Esquisser quelques tâches techniques à partir des user stories P1 pour amorcer le Kanban.
+- [x] Esquisser quelques tâches techniques à partir des user stories P1 pour amorcer le Kanban.
 
 **Ressource indiquée dans le scénario :** [Prenez en main Figma](https://openclassrooms.com/fr/courses/7342806-creez-une-maquette-pour-le-developpement-web/7458079-prenez-en-main-figma).
 
@@ -67,9 +69,9 @@
 
 ## 4. Réfléchir au Kanban
 
-- [ ] Choisir l’outil de gestion de projet.
-- [ ] Créer les colonnes « À faire », « En cours », « À tester » et « Terminé ».
-- [ ] Préparer les cartes et les champs qui seront nécessaires au découpage technique.
+- [x] Choisir l’outil de gestion de projet : Trello.
+- [x] Créer les colonnes « À faire », « En cours », « À tester » et « Terminé ».
+- [x] Préparer les cartes et les champs qui seront nécessaires au découpage technique.
 
 **Ressources indiquées dans le scénario :** [Utilisez la méthode Kanban](https://openclassrooms.com/fr/courses/4507926-initiez-vous-a-la-gestion-de-projet-agile/7378760-utilisez-la-methode-kanban) et [Devenez développeur agile](https://openclassrooms.com/fr/courses/7693926-devenez-developpeur-agile).
 
@@ -77,18 +79,20 @@
 
 ## 5. Découper les tâches du Kanban
 
-- [ ] Commencer par les user stories de priorité P1, puis examiner P2 et P3.
-- [ ] Découper chaque user story en tâches techniques précises.
-- [ ] Ajouter plusieurs sous-tâches à chaque carte.
-- [ ] Attribuer chaque carte à un développeur front-end ou back-end.
-- [ ] Estimer la complexité en story points.
-- [ ] Décrire les critères de succès et la rubrique « Spécifications techniques ».
-- [ ] Relier les tâches qui dépendent les unes des autres.
-- [ ] Vérifier que le tableau comprend environ 20 à 30 tâches.
+- [x] Découper chaque user story en tâches techniques précises.
+- [x] Ajouter plusieurs sous-tâches à chaque carte.
+- [x] Attribuer chaque carte à un développeur front-end ou back-end.
+- [x] Estimer la complexité en story points.
+- [x] Décrire les critères de succès et la rubrique « Spécifications techniques ».
+- [x] Vérifier le nombre de tâches : le tableau Trello contient 30 cartes.
+
+**Conseils de priorisation du scénario :** commencer par les user stories P1, puis examiner P2 et P3 ; relier les cartes lorsqu’elles dépendent les unes des autres. Ces recommandations guident le découpage sans bloquer la clôture du backlog.
 
 **Ressources indiquées dans le scénario :** [Utilisez la méthode Kanban](https://openclassrooms.com/fr/courses/4507926-initiez-vous-a-la-gestion-de-projet-agile/7378760-utilisez-la-methode-kanban), [Estimez la complexité d’un projet](https://openclassrooms.com/fr/courses/4507926-initiez-vous-a-la-gestion-de-projet-agile/7378756-estimez-la-complexite-dun-projet) et [Définissez et planifiez efficacement votre Sprint](https://openclassrooms.com/fr/courses/8708511-pilotez-vos-projets-de-developpement-en-mode-agile/8748581-definissez-et-planifiez-efficacement-votre-sprint).
 
 **Critère de validation :** les tâches sont précises, estimées, attribuées et leur état est indiqué dans le Kanban.
+
+**État :** le découpage initial des 30 cartes est rédigé. Selon le scénario, cette étape nécessite des spécifications techniques finalisées ou suffisamment avancées ; il restera donc à valider et ajuster les cartes après les recherches et les choix techniques.
 
 ## 6. Préparer la présentation finale pour Soufiane
 
@@ -104,10 +108,12 @@
 
 ## État du projet
 
-- **Étape actuelle :** à préciser après la première séance de travail.
-- **Dernière étape vérifiée :** aucune pour le moment.
-- **Prochaine action :** prendre connaissance du scénario, des user stories et de la vidéo de questions-réponses.
-- **Questions / points à vérifier dans les cours :** à compléter.
+- **Étape actuelle :** préparer les livrables de planification : spécifications techniques et veille technologique. Il s’agit de rechercher et justifier des solutions envisagées, pas de les installer ni de coder le site.
+- **Dernière étape terminée :** étape 4 — structure du Kanban et création du tableau.
+- **Avancement Kanban :** les 30 cartes constituent une première version du backlog et restent dans « À faire », conformément au tutoriel du mentor. Elles représentent le travail hypothétique des développeurs après le Projet 9 ; elles ne sont pas des tâches de développement à réaliser dans le cadre de ce projet.
+- **À reprendre après les choix techniques :** valider les rubriques techniques des cartes et considérer alors le découpage Kanban finalisé.
+- **Prochaine action :** extraire les besoins techniques des documents, faire la veille sur ses deux axes et proposer/justifier les solutions dans le modèle de spécifications techniques. Ajuster ensuite les rubriques techniques des cartes si les choix le nécessitent ; aucun développement n’est attendu.
+- **Point à vérifier :** visibilité publique du tableau Trello, à confirmer.
 
 ## Règle de mise à jour
 

@@ -1,0 +1,401 @@
+MENTORAT AVEC CLÉMENT — PROJET 9
+Transcription corrigée et mise en forme
+Date : 1er décembre 2026 (date évoquée pendant l'échange)
+
+Note éditoriale
+Cette version corrige les erreurs manifestes de reconnaissance vocale, rétablit la ponctuation et organise les échanges en paragraphes. Les formulations ont été légèrement fluidifiées lorsque le sens était clair, sans chercher à résumer le mentorat. Certains noms d'outils ou termes techniques mal reconnus ont été normalisés lorsqu'ils étaient identifiables (Trello, Kanban, Scrum, backlog, user story, critères d'acceptation, Cypress, pair programming, DevOps). Quelques passages demeurent incertains ; ils sont signalés entre crochets plutôt que complétés arbitrairement.
+
+---
+
+1. LE TABLEAU KANBAN ET LE PROJET DE PLANIFICATION
+
+APPRENANT — 
+Le projet de planification, puis le fameux projet de test, qui est vraiment le projet de test. Pour ma partie planification, je ne sais pas si tu as des questions. En tout cas, on va en reparler un petit peu, parce que les cours ne sont pas très longs.
+
+J'ai regardé la vidéo ce matin pour le projet 9 et j'ai commencé le Kanban. Je voulais te montrer un peu ce que j'avais fait avant de développer les autres éléments. Peut-être voir le premier élément que j'ai créé pour ensuite en faire un modèle.
+
+Je voulais aussi savoir si ce projet allait être évalué par un évaluateur, comme les projets de développement, ou s'il n'y aurait aucun évaluateur.
+
+MENTOR — 
+D'accord. Montre-moi ce que tu as fait.
+
+APPRENANT —
+J'ai utilisé Trello. J'ai déjà créé les colonnes « À faire », « En cours » et « Terminé ». Je ne sais pas si c'est exactement ce qui était demandé. Je ne suis pas encore très sûr de la structure minimale à mettre en place.
+
+MENTOR —
+Le strict minimum, c'est d'avoir les colonnes « À faire », « En cours » et « Terminé ». Après, tu peux ajouter des colonnes si tu le souhaites. Tu peux, par exemple, ajouter « À tester ».
+
+Tu peux aussi découper davantage les étapes. Entre « À faire » et « Terminé », tu pourrais avoir « Conception », « Conception réalisée », « En cours de développement », « En cours de relecture de merge request » ou encore « En cours de modification des tests d'acceptation ».
+
+Il n'y a pas de règle stricte sur ce point. Le minimum, c'est « À faire », « En cours » et « Terminé ». Ensuite, tu peux adapter le tableau à ta façon de travailler.
+
+APPRENANT —
+D'accord. Et à l'intérieur des cartes, qu'est-ce que tu penses de la forme ? C'est un peu compliqué, parce que dans Kanban, il n'y a pas vraiment de cadre imposé.
+
+---
+
+2. KANBAN, SCRUM ET LA RÉDACTION DES TICKETS
+
+MENTOR —
+Je préfère très largement Scrum, pour plusieurs raisons, notamment en ce qui concerne le cadre.
+
+Avec Scrum, on t'impose un cadre pour rédiger les tickets, aussi bien pour la description du ticket que pour les critères d'acceptation.
+
+La rédaction d'une user story suit généralement cette structure :
+
+« En tant que… je veux… afin de… »
+
+- « En tant que » indique pour qui on réalise la fonctionnalité.
+- « Je veux » décrit l'action ou le besoin.
+- « Afin de » explique le but recherché.
+
+Par exemple : « En tant qu'étudiant, je veux remplir mon [élément de projet — formulation incertaine dans la transcription] afin de [finalité à préciser]. »
+
+Cette structure n'est pas aussi formalisée dans Kanban. Elle est davantage associée aux pratiques de Scrum. Personnellement, je trouve ce cadre intéressant parce qu'il t'oblige à préciser les choses.
+
+Il y a également un autre élément très utile, notamment pour les tests automatisés qui viendront ensuite : le format des critères d'acceptation.
+
+On utilise le modèle :
+
+« Étant donné… lorsque… alors… »
+
+- « Étant donné » décrit l'état initial.
+- « Lorsque » décrit l'action déclenchante.
+- « Alors » décrit le résultat attendu.
+
+Par exemple :
+
+« Étant donné que je suis un utilisateur connecté, lorsque je clique sur tel bouton, alors je vois les informations attendues et je peux cliquer sur un autre bouton pour télécharger le document au format PDF. »
+
+Ce format peut paraître un peu robotique au départ. Mais si tu fais l'exercice et que tu y réfléchis, tu vas en comprendre les bénéfices.
+
+Le premier bénéfice, c'est que ces critères d'acceptation sont beaucoup plus faciles à automatiser. Les tests automatisés sont, en quelque sorte, des traductions des critères d'acceptation en instructions exécutables.
+
+À Pôle emploi, dans une équipe avec laquelle j'ai travaillé, nous demandions notamment aux Product Owners de rédiger les critères sous cette forme : « Étant donné… lorsque… alors… ».
+
+Ensuite, il y avait un échange entre l'automaticien de test et le développeur. L'automaticien pouvait reprendre directement cette formulation dans le fichier de tests Cypress, puis la traduire en étapes techniques.
+
+Par exemple, « Étant donné que je suis un utilisateur connecté » signifie concrètement qu'il faut arriver sur l'application, se connecter, saisir un identifiant et un mot de passe, obtenir le token nécessaire, et se retrouver dans l'état d'un utilisateur connecté.
+
+On peut ensuite associer cette étape à une définition technique réutilisable : ce qu'on appelle parfois un dictionnaire d'étapes. L'étape « utilisateur connecté » correspond alors à une série d'actions préparées dans le code de test.
+
+Lorsque le critère dit « lorsque je clique sur tel bouton », l'automaticien va chercher dans le code du front-end le sélecteur correspondant — par exemple un sélecteur CSS — pour identifier le bon élément.
+
+Le deuxième bénéfice, c'est que cette structure t'oblige à réfléchir précisément à ce qui déclenche une action.
+
+Qu'est-ce qui provoque le comportement ? Est-ce un clic sur un bouton, un événement ou autre chose ? Tu dois le préciser. Cela évite les sous-entendus.
+
+C'est très utile pour un robot, mais aussi pour un autre être humain. Imagine qu'une personne reprenne un ticket que tu as rédigé, alors que tu n'es pas disponible pour lui expliquer ce que tu voulais dire.
+
+Si tu écris : « Étant donné un client, lorsque je demande un ticket, alors je vois la TVA sur mon ticket », c'est déjà beaucoup plus parlant. On comprend qu'il faut vérifier la présence de la TVA. On peut aussi préciser les autres informations attendues : le prix hors taxes, le prix TTC, un numéro de commande, etc.
+
+Cette formulation limite fortement les implicites. Elle t'oblige à décrire ce qui te paraît évident à un instant donné, mais qui ne le sera peut-être pas pour la personne qui prendra le relais.
+
+APPRENANT —
+D'accord. C'est intéressant de faire directement le lien entre ce projet et le projet suivant. Ce serait bien de commencer à prendre ces habitudes.
+
+J'ai déjà un peu travaillé avec Jira et Trello, mais je ne savais pas forcément comment organiser tout ça.
+
+MENTOR —
+Je te parle surtout de pratiques, pas d'outils. C'est la même logique quel que soit le logiciel : il faut simplement adapter la manière de faire.
+
+Si tu veux respecter cette approche et t'entraîner pour le projet suivant, ce serait bien de l'appliquer dès maintenant.
+
+Ce n'est pas un logiciel particulier : c'est une manière de rédiger et de structurer le travail. Il existe éventuellement des extensions ou des outils qui facilitent cette rédaction, mais le principe ne dépend pas d'un outil.
+
+---
+
+3. L'AGILITÉ : UN ÉTAT D'ESPRIT
+
+MENTOR —
+Indépendamment de ça, tu peux suivre les cours, bien sûr. Mais je trouve qu'ils sont très mal faits. Il y a beaucoup d'étudiants qui valident les projets sans que les fondamentaux soient réellement compris.
+
+Ce qu'il faut comprendre, c'est que l'agilité est un état d'esprit, pas une méthode. Dire « la méthode agile » est déjà, à proprement parler, une simplification.
+
+L'agilité s'oppose notamment au cycle en V.
+
+Dans le cycle en V, chacun réalise son travail dans son coin, puis transmet le résultat à la personne qui intervient ensuite. Les rôles sont davantage cloisonnés et la hiérarchie est généralement plus verticale.
+
+Il existe des aspects de cette organisation que je n'apprécie pas particulièrement, mais elle existe et elle a ses usages.
+
+L'agilité prône davantage une organisation horizontale. Pour simplifier, chacun apporte sa contribution et son expertise au projet.
+
+Par exemple, tu es développeur et tu es expert du code, mais tu peux aussi donner ton avis sur le design. Dans une organisation très cloisonnée, le designer fait le design, le développeur développe, et chacun reste dans son domaine.
+
+Cela change complètement le rapport au travail. Tu es partie prenante de la réalisation du produit, et pas seulement de la réalisation du code qui t'a été confié.
+
+Tout cela relève de l'état d'esprit.
+
+Tu peux chercher le « Agile Manifesto », ou Manifeste Agile. C'est le texte fondateur auquel on se réfère. Il présente quatre valeurs et douze principes. Tu peux consulter la version française si tu n'es pas très à l'aise avec l'anglais.
+
+Les quatre valeurs sont les suivantes :
+
+1. Les individus et leurs interactions plus que les processus et les outils.
+2. Des logiciels opérationnels plus qu'une documentation exhaustive.
+3. La collaboration avec les clients plus que la négociation contractuelle.
+4. L'adaptation au changement plus que le suivi d'un plan.
+
+Il faut bien insister sur le mot « plus » : cela ne signifie pas que les processus, les outils, la documentation ou les plans n'ont aucune importance. Cela signifie qu'on accorde davantage de valeur aux éléments placés en premier.
+
+PREMIÈRE VALEUR : LES INDIVIDUS ET LES INTERACTIONS PLUS QUE LES PROCESSUS ET LES OUTILS
+
+Ce qu'on privilégie, ce sont les individus et les interactions.
+
+Par exemple, lorsqu'on prépare une user story ou une conception, on va échanger, dialoguer et confronter les points de vue.
+
+Cela ne veut pas dire qu'il n'y aura aucun processus ni aucune trace écrite. À la fin, il peut être nécessaire de faire un schéma pour expliquer ce qui a été décidé et pourquoi.
+
+Mais le processus et l'outil ne doivent pas prendre le pas sur les échanges entre les personnes.
+
+DEUXIÈME VALEUR : UN LOGICIEL OPÉRATIONNEL PLUS QU'UNE DOCUMENTATION EXHAUSTIVE
+
+C'est une opposition assez forte avec certaines pratiques du cycle en V, dans lesquelles on pouvait produire une documentation très détaillée alors que le logiciel, lui, fonctionnait mal ou était encore très bogué.
+
+Dans l'approche agile, on considère que la métrique la plus importante est que le logiciel fonctionne.
+
+La documentation viendra ensuite si elle est nécessaire. Si l'utilisateur n'a pas besoin d'une documentation particulière parce que le logiciel est suffisamment intuitif, il n'est pas forcément utile d'en produire une quantité considérable.
+
+On peut prendre l'exemple d'Apple et de l'iPhone. Apple a réussi à proposer un téléphone avec très peu de boutons physiques. Au départ, beaucoup de personnes pensaient que c'était un pari risqué et que ce n'était pas une bonne idée. D'autres fabricants, comme BlackBerry, conservaient davantage de boutons physiques. Finalement, Apple a remporté cette bataille.
+
+TROISIÈME VALEUR : LA COLLABORATION AVEC LES CLIENTS PLUS QUE LA NÉGOCIATION CONTRACTUELLE
+
+On ne peut pas vraiment travailler de manière agile avec un client qui ne veut jamais être sollicité, auquel on ne peut pas poser de questions.
+
+Imaginons que tu aies besoin de comprendre ce qu'est une facture, une TVA ou un bon de commande. Si le client ne peut pas te l'expliquer, ou s'il te répond qu'il n'a pas le temps, la collaboration devient difficile.
+
+La collaboration avec le client est donc essentielle.
+
+C'est aussi une différence avec le cycle en V. On peut comparer cette organisation à la construction d'une maison : si tu veux déplacer une fenêtre de dix centimètres après validation des plans, le changement peut entraîner une nouvelle négociation et des frais supplémentaires.
+
+Dans l'approche agile, l'idée est plutôt de construire le produit progressivement, en échangeant régulièrement et en adaptant le travail.
+
+QUATRIÈME VALEUR : L'ADAPTATION AU CHANGEMENT PLUS QUE LE SUIVI D'UN PLAN
+
+Dans une organisation traditionnelle, on aime souvent établir un plan et le suivre jusqu'au bout.
+
+Mais que se passe-t-il si le contexte change ?
+
+J'ai justement un exemple dans mon équipe. J'ai été formateur agile à Pôle emploi et je commençais mes formations en expliquant qu'on ne peut pas faire de l'agilité avec tout le monde.
+
+Dans mon équipe actuelle, j'ai un développeur qui n'a pas du tout cet état d'esprit. Nous avions prévu du travail pour trois semaines. Au bout de cinq jours, presque tout était terminé. Mais il n'était pas content à l'idée qu'on ajoute du travail, parce que cela ne correspondait plus au plan initial.
+
+Je lui faisais remarquer que, dans cette logique, nous allions donc rester dix jours sans rien faire alors que le travail était terminé.
+
+Pour moi, ce n'est pas le bon état d'esprit. Il faut pouvoir s'adapter à la situation et au travail réellement disponible.
+
+Voilà ce que je voulais te rappeler sur les valeurs de l'agilité.
+
+---
+
+4. LES DOUZE PRINCIPES ET LES DIFFÉRENTES MÉTHODES AGILES
+
+MENTOR —
+Derrière les quatre valeurs, tu trouveras douze principes qui en découlent. Je te laisserai les regarder. Nous n'allons pas les détailler maintenant.
+
+APPRENANT —
+J'aime bien la photo d'arrière-plan. On dirait un insecte… ou le temple du Soleil, derrière !
+
+MENTOR —
+Une fois que tu as compris ce qu'est l'agilité, tu peux découvrir les différentes méthodes qui en découlent.
+
+Tu as notamment :
+
+- Kanban ;
+- Scrum ;
+- DevOps ;
+- Extreme Programming (XP) ;
+- SAFe.
+
+Ce sont des approches et des cadres de travail différents.
+
+Quand tu as un peu d'expérience en agilité, ce qui est intéressant, c'est de pouvoir aller chercher les bonnes pratiques à différents endroits. Il y a de bonnes idées dans chacune de ces approches.
+
+EXEMPLE : EXTREME PROGRAMMING ET LE PAIR PROGRAMMING
+
+En Extreme Programming, il existe notamment une pratique qui consiste à faire travailler deux développeurs ensemble sur une même tâche : le pair programming.
+
+L'idée est notamment d'éviter qu'une seule personne soit la seule à connaître une partie du code. Si un développeur quitte l'équipe, il ne faut pas que plus personne ne sache maintenir ce qu'il a développé.
+
+On fait donc travailler les développeurs au moins à deux sur certains développements.
+
+D'un point de vue managérial, on peut entendre l'objection suivante : « Mais il y a deux personnes qui travaillent sur le même sujet ! »
+
+Pourtant, si on regarde le coût global, cette pratique peut être rentable. Deux cerveaux travaillent sur le même problème et se relisent mutuellement. Cela peut permettre de réduire fortement le nombre de bugs — parfois dans des proportions très importantes — et d'éviter les retours après livraison.
+
+Une fonctionnalité peut ainsi être terminée avec moins de corrections ultérieures.
+
+EXEMPLE : DEVOPS ET L'AUTOMATISATION
+
+La chaîne d'intégration continue et la chaîne de déploiement continu, dont nous avons déjà parlé plusieurs fois, sont notamment associées aux pratiques DevOps.
+
+Les opérations d'installation, de vérification et de déploiement doivent être automatisées autant que possible.
+
+Un robot exécute toujours les mêmes instructions. Si tu le programmes mal, il reproduira l'erreur mille fois. Mais si tu le programmes correctement, il pourra répéter correctement l'opération mille fois.
+
+Contrairement à un humain, il ne va pas se tromper parce qu'il est fatigué, déconcentré ou qu'il a cliqué à côté.
+
+C'est tout l'intérêt de l'automatisation : fiabiliser les opérations répétitives.
+
+[Le mentor montre un élément à l'écran et commente le positionnement de la souris ; passage peu important pour le contenu pédagogique.]
+
+---
+
+5. LA SIMPLICITÉ ET LA SURINGÉNIERIE
+
+MENTOR —
+Un autre principe important concerne la simplicité.
+
+La simplicité, c'est l'art de minimiser la quantité de travail inutile.
+
+Dans le cycle en V, on avait parfois tendance à vouloir corriger des problèmes qui ne se produiraient jamais dans la réalité. On faisait alors de la suringénierie — ou « overengineering » en anglais.
+
+La suringénierie consiste à concevoir des solutions trop complexes pour des problèmes qui n'existent pas réellement, ou dont la probabilité d'apparition est extrêmement faible.
+
+On peut prendre l'exemple d'une voiture et de sa roue de secours. Quelle est la probabilité que ta roue de secours crève elle aussi, au moment précis où tu as déjà un pneu crevé ? Elle est tellement faible que l'effort nécessaire pour prévoir cette situation n'en vaut probablement pas la peine.
+
+C'est l'idée : il faut savoir distinguer les problèmes réels des problèmes purement théoriques, et ne pas ajouter de complexité inutile.
+
+Pour revenir à ta question initiale, c'est pour cela que je trouve intéressant d'utiliser Kanban tout en allant chercher certaines pratiques de Scrum.
+
+Tu peux notamment reprendre :
+
+- la structure « En tant que… je veux… afin de… » pour les user stories ;
+- la structure « Étant donné… lorsque… alors… » pour les critères d'acceptation.
+
+Cela te donnera un cadre plus précis pour rédiger tes tickets.
+
+---
+
+6. COMMENT APPLIQUER CES PRATIQUES AU PROJET 9 ?
+
+APPRENANT —
+Est-ce que cela me permet déjà de me préformater le cerveau, en quelque sorte ?
+
+Avec cette page, j'ai mon socle. Si je m'inspire de cette page, finalement, je n'ai pas forcément besoin de suivre tous les cours ?
+
+MENTOR —
+Si tu regardes une bonne vidéo sur YouTube, cela peut suffire largement à comprendre le sujet, et même mieux que certains cours de la formation, qui sont vraiment mauvais.
+
+APPRENANT —
+Ce matin, je me basais justement sur cette vidéo. Je vais revoir un peu ce que j'ai appris et m'inspirer davantage de la méthode agile présentée dans cette vidéo.
+
+Pour Trello, je travaille dessus, donc il n'y a pas de problème.
+
+MENTOR —
+Trello est simplement un outil, au même titre que GitLab, Bitbucket ou d'autres plateformes qui utilisent Git. Au final, cela reste Git.
+
+Ton backlog pourrait être dans Jira, Trello, un tableur Excel, Google Drive ou GitLab. C'est simplement une représentation du travail à réaliser.
+
+Trello convient donc très bien.
+
+APPRENANT —
+D'accord. Et à l'intérieur des tickets, je dois donc mettre la description selon ta méthode ?
+
+Je comprends mieux, parce que les checklists que j'avais préparées me semblaient parfois un peu redondantes. Je me demandais si elles apportaient vraiment quelque chose, puisqu'elles répétaient plus ou moins ce qui était déjà écrit dans la user story.
+
+MENTOR —
+Je ne sais pas exactement ce que tu as en tête, mais ce que j'essaie de faire, chaque fois que je rédige un ticket, c'est de me poser la question suivante :
+
+« Si quelqu'un prend ce ticket à ma place, alors que je ne suis pas là pour lui expliquer ce que je voulais dire, est-ce qu'il est capable de réaliser le travail ? »
+
+Si tu utilises la structure « En tant que… je veux… afin de… » pour la description, puis « Étant donné… lorsque… alors… » pour les critères d'acceptation, et que tu découpes éventuellement le travail en quelques tâches, la personne devrait être capable d'avancer sans avoir besoin de te demander des explications.
+
+APPRENANT —
+D'accord. Je vais essayer ta méthode. La semaine prochaine, tu me diras si c'est bien ce que tu imaginais.
+
+MENTOR —
+Oui, ça marche. C'est une pratique qui est utilisée en entreprise. Après, cela dépend du niveau de maturité agile de l'équipe.
+
+---
+
+7. DURÉE À CONSACRER AU PROJET 9 ET PRÉPARATION DU PROJET 10
+
+APPRENANT —
+Sur ce projet, tu me conseilles de rester combien de temps ? Ma formation se termine le 14 mars et je voudrais vraiment passer du temps sur le projet 10, parce que je pense que je vais y consacrer beaucoup de temps.
+
+MENTOR —
+En général, les étudiants consacrent à ce projet une ou deux séances de mentorat. On peut se voir une fois, éventuellement une deuxième fois.
+
+Là, nous sommes le 1er décembre. Il faudrait envisager de passer ta soutenance autour du 15 ou du 22 décembre, ou éventuellement un peu plus tard.
+
+C'est généralement le temps que les gens y consacrent.
+
+APPRENANT —
+D'accord. Ce n'est pas le projet le plus compliqué, quand même ?
+
+MENTOR —
+Non, pas du tout. Il est surtout un peu pénible parce qu'il faut trouver des technologies.
+
+APPRENANT —
+Oui, j'ai compris qu'il fallait trouver des technologies. Par exemple, j'utilise React, mais je pourrais choisir autre chose. Je ne sais pas trop où chercher.
+
+MENTOR —
+Sur ce projet, tu n'es pas évalué sur la pertinence absolue de tes choix technologiques.
+
+Si tu proposes quelque chose d'un peu surprenant, personne ne sera nécessairement là pour te dire que c'est bien ou mal. Ce qui sera surtout évalué, c'est ta démarche intellectuelle.
+
+En gros, tu peux proposer une solution, mais tu dois être capable de la justifier. C'est surtout cela qu'on va vérifier.
+
+APPRENANT —
+D'accord. Merci.
+
+---
+
+8. RESSOURCES POUR APPROFONDIR LE SUJET
+
+APPRENANT —
+Est-ce que tu aurais des ressources, des blogs ou des choses qui pourraient m'aider à me mettre à jour sur ce projet et sur les technologies ?
+
+Dans la vidéo que j'ai regardée, la personne parlait notamment d'un blog. Je suis allé voir, mais les informations partaient un peu dans tous les sens.
+
+Je vais aussi chercher des vidéos complètes sur Scrum.
+
+MENTOR —
+Cette personne est plutôt bien. Après, sa vidéo date peut-être de neuf ans, donc il faut voir si elle est toujours pertinente.
+
+APPRENANT —
+Je vais chercher sur YouTube.
+
+MENTOR —
+Le problème, c'est que l'agilité a parfois été récupérée par des entreprises qui en ont fait une sorte de pseudo-management, en dénaturant complètement les principes.
+
+J'ai déjà vu, par exemple, une vidéo sur Scrum dans laquelle la personne expliquait qu'il ne fallait pas faire de rétrospective.
+
+Or, s'il y a bien une pratique que l'on retrouve dans les différentes approches agiles, c'est le fait de prendre régulièrement du recul sur son fonctionnement.
+
+Une rétrospective, c'est le moment où l'équipe s'arrête pour se demander :
+
+« Qu'est-ce qui ne fonctionne pas ? Qu'est-ce qui pourrait être amélioré ? Comment peut-on faire mieux ? »
+
+Il faut donc apprendre à sélectionner les bonnes ressources.
+
+Je vais essayer de retrouver la vidéo que j'avais mise de côté.
+
+APPRENANT —
+Elle est en français ?
+
+MENTOR —
+Oui, il y en a en français et d'autres en anglais. Mais si tu trouves une bonne vidéo en anglais, les sous-titres et la traduction peuvent aussi aider.
+
+APPRENANT —
+D'accord, je vais regarder ça.
+
+---
+
+9. FIN DU MENTORAT
+
+APPRENANT —
+Impeccable. Merci Clément.
+
+MENTOR —
+Avec plaisir. Je te dis à la prochaine, à la semaine prochaine.
+
+APPRENANT —
+Passe une bonne journée. Merci, ciao !
+
+MENTOR —
+Ciao, ciao.
+
+---
+
+FIN DE LA TRANSCRIPTION
