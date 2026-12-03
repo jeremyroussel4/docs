@@ -9,6 +9,7 @@
 ## Livrables attendus
 
 - [ ] **Spécifications techniques** du Menu Maker : stratégie technique, choix expliqués, 15 pages maximum.
+- [x] Créer le brouillon de travail en Markdown : [brouillon des spécifications techniques](brouillon-specifications-techniques.md), à compléter puis à reporter dans le modèle fourni.
 - [ ] **Tableau Kanban** : environ 20 à 30 tâches techniques, classées dans les colonnes « À faire », « En cours », « À tester » et « Terminé ». Les 30 cartes sont déjà renseignées comme première version du backlog ; leur validation finale dépend de l’avancement des spécifications techniques.
 - [ ] **Système de veille** : deux axes de curation avec 5 à 10 sources chacun, provenant de plusieurs types de supports.
 - [ ] **Présentation finale** : compléter le support de Soufiane, 20 diapositives maximum.
@@ -42,11 +43,16 @@
 
 **Prérequis indiqué dans le scénario :** avoir commencé les spécifications techniques et le Kanban. Les premières pistes et tâches sont donc amorcées à l’étape 1, puis la veille aide à les vérifier et à les affiner.
 
-- [ ] Définir l’axe lié au projet Menu Maker : technologies et notions utiles aux choix techniques.
-- [ ] Définir l’axe général du développement web : frameworks, bibliothèques, accessibilité et sécurité.
-- [ ] Sélectionner 5 à 10 sources pour chaque axe, sur plusieurs types de supports.
-- [ ] Configurer l’outil de veille choisi.
-- [ ] Reporter les éléments retenus dans le modèle technique : solution, description de la solution et justification.
+**Réalisé**
+
+- [x] Créer dans Feedly les dossiers « Menu Maker — technologies » et « Développement web », correspondant aux deux axes de la consigne.
+- [x] Ajouter cinq sources par axe : React Blog, Next.js Blog, PostgreSQL News, Prisma Blog et MongoDB Blog pour « Menu Maker — technologies » ; W3C Blog, MDN Blog, web.dev Blog, PortSwigger Blog et la chaîne YouTube Chrome for Developers pour « Développement web ».
+
+**À faire**
+
+- [ ] Consulter les contenus et retenir 5 à 10 sources pertinentes par axe, en veillant à la diversité des supports.
+- [ ] Consigner les observations utiles dans [veille.md](veille.md).
+- [ ] Mettre à jour les spécifications techniques à partir de la veille, en étayant les colonnes « Solution », « Description de la solution » et « Justification ».
 
 **Suivi des sources :** voir [veille.md](veille.md).
 
@@ -112,7 +118,7 @@
 - **Dernière étape terminée :** étape 4 — structure du Kanban et création du tableau.
 - **Avancement Kanban :** les 30 cartes constituent une première version du backlog et restent dans « À faire », conformément au tutoriel du mentor. Elles représentent le travail hypothétique des développeurs après le Projet 9 ; elles ne sont pas des tâches de développement à réaliser dans le cadre de ce projet.
 - **À reprendre après les choix techniques :** valider les rubriques techniques des cartes et considérer alors le découpage Kanban finalisé.
-- **Prochaine action :** extraire les besoins techniques des documents, faire la veille sur ses deux axes et proposer/justifier les solutions dans le modèle de spécifications techniques. Ajuster ensuite les rubriques techniques des cartes si les choix le nécessitent ; aucun développement n’est attendu.
+- **Prochaine action :** choisir un besoin prioritaire dans les user stories et les spécifications fonctionnelles, puis l’analyser pas à pas dans le brouillon Markdown. Faire la veille et proposer/justifier les solutions avant de reporter les choix dans le modèle fourni ; ajuster ensuite les rubriques techniques des cartes si nécessaire. Aucun développement n’est attendu.
 - **Point à vérifier :** visibilité publique du tableau Trello, à confirmer.
 
 ## Règle de mise à jour

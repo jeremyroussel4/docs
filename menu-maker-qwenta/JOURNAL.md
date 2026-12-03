@@ -2,6 +2,14 @@
 
 Ce journal garde une trace des séances, des décisions, des vérifications et des prochaines actions. Il ne sert pas à recopier le scénario.
 
+### 2026-12-03 — Brouillon technique et démarrage de la veille
+
+Création de `brouillon-specifications-techniques.md`, un support de travail Markdown structuré selon les six rubriques du modèle fourni. Les choix restent à explorer ou à vérifier : aucune technologie n’a été arrêtée. Le README et la roadmap renvoient au brouillon ; la prochaine séance commencera par l’analyse d’un besoin prioritaire à partir des user stories et des spécifications fonctionnelles.
+
+Feedly a été configuré avec deux dossiers correspondant aux axes de la consigne : « Menu Maker — technologies » (React Blog, Next.js Blog, PostgreSQL News, Prisma Blog et MongoDB Blog) et « Développement web » (W3C Blog, MDN Blog, web.dev Blog, PortSwigger Blog et la chaîne YouTube Chrome for Developers). Cette configuration marque le démarrage de la veille : les sources sont regroupées dans Feedly, mais restent à consulter et à analyser. Les informations utiles seront consignées dans `veille.md`, puis serviront à étayer les colonnes « Solution », « Description de la solution » et « Justification » des spécifications techniques. Aucun choix technologique définitif n’a été arrêté aujourd’hui.
+
+**Utilisation de l’IA :** Copilot a préparé la structure guidée du brouillon et a mis à jour ce suivi à la demande de l’utilisateur. Le brouillon a été comparé aux rubriques du modèle joint et au scénario ; la configuration Feedly et les prochaines étapes ont été consignées sans présenter les sources comme analysées ni inventer de choix technique.
+
 ### 2026-12-01 — Backlog Kanban et prochaine étape
 
 Revue du tableau Trello avec Copilot à la demande de l’utilisateur. Le tableau contient 30 cartes dans « À faire » et les quatre colonnes demandées. Le tutoriel du mentor précise que le Kanban est un backlog du développement futur : le Projet 9 est une simulation de préparation et de planification, sans développement réel du site. L’utilisateur confirme que les 30 cartes sont renseignées ; deux cartes ont également été contrôlées. Après relecture du scénario, le découpage est suivi comme une première version, car l’étape 5 demande des spécifications techniques finalisées ou suffisamment avancées avant sa validation. Les rubriques techniques des cartes resteront à valider et ajuster après les recherches et les choix proposés.

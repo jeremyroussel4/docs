@@ -8,6 +8,7 @@ Documentation personnelle pour le projet OpenClassrooms [Planifiez le développe
 - [JOURNAL.md](JOURNAL.md) — séances, vérifications, décisions et usage de l’IA.
 - [lexique.md](lexique.md) — termes du scénario, à compléter après les cours.
 - [veille.md](veille.md) — axes et sources de veille demandés.
+- [brouillon-specifications-techniques.md](brouillon-specifications-techniques.md) — support de travail guidé avant de remplir le modèle final.
 
 
 ## Coordination avec l’IA
