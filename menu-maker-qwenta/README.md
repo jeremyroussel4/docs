@@ -8,7 +8,8 @@ Documentation personnelle pour le projet OpenClassrooms [Planifiez le développe
 - [JOURNAL.md](JOURNAL.md) — séances, vérifications, décisions et usage de l’IA.
 - [lexique.md](lexique.md) — termes du scénario, à compléter après les cours.
 - [veille.md](veille.md) — axes et sources de veille demandés.
-- [brouillon-specifications-techniques.md](brouillon-specifications-techniques.md) — support de travail guidé avant de remplir le modèle final.
+- [Comparatif front-end](outputs/01a23b5b-a0e4-7803-997c-f3ba3ac64d51/Comparatif_front-end_Menu_Maker.xlsx) — comparaison exploratoire des pistes front-end.
+- [brouillon-specifications-techniques.md](brouillon-specifications-techniques.md) — synthèse de travail des choix retenus et des points restant à confirmer.
 
 
 ## Coordination avec l’IA
@@ -22,6 +23,7 @@ Documentation personnelle pour le projet OpenClassrooms [Planifiez le développe
 - [Modèle de spécifications techniques](sources_modele-specifications-techniques.odt)
 - [Présentation de Soufiane](sources_presentation-soufiane.pptx)
 - [User stories et export Notion](user-stories/)
+- [Spécifications techniques — document final en cours de finalisation](https://docs.google.com/document/d/1gkZ6ixB-JeYQoKK_Lipfr1rv_kUlFskp/edit)
 
 ## Cours OpenClassrooms
 
